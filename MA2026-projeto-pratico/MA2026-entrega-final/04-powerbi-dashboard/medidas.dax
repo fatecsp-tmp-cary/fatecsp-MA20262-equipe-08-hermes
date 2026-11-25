@@ -1,0 +1,4 @@
+Valor das vendas = DIVIDE(SUM(Vendas[valor_centavos]), 100)
+Pedidos com vendas = DISTINCTCOUNT(Vendas[id_pedido])
+Registros de venda = COUNTROWS(Vendas)
+Valor médio por pedido = DIVIDE([Valor das vendas], [Pedidos com vendas])

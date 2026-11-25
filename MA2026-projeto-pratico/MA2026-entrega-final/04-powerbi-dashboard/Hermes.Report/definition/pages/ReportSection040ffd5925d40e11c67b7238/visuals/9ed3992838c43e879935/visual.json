@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "9ed3992838c43e879935",
+  "position": {
+    "x": 22,
+    "y": 485,
+    "z": 100,
+    "height": 207,
+    "width": 1234,
+    "tabOrder": 48522
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pedidos"
+                    }
+                  },
+                  "Property": "pagamento"
+                }
+              },
+              "queryRef": "Pedidos.pagamento",
+              "nativeQueryRef": "pagamento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vendas"
+                    }
+                  },
+                  "Property": "Pedidos com vendas"
+                }
+              },
+              "queryRef": "Vendas.Pedidos com vendas",
+              "nativeQueryRef": "Pedidos com vendas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vendas"
+                    }
+                  },
+                  "Property": "Registros de venda"
+                }
+              },
+              "queryRef": "Vendas.Registros de venda",
+              "nativeQueryRef": "Registros de venda"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vendas"
+                    }
+                  },
+                  "Property": "Valor das vendas"
+                }
+              },
+              "queryRef": "Vendas.Valor das vendas",
+              "nativeQueryRef": "Valor das vendas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vendas"
+                    }
+                  },
+                  "Property": "Valor médio por pedido"
+                }
+              },
+              "queryRef": "Vendas.Valor médio por pedido",
+              "nativeQueryRef": "Valor médio por pedido"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Conferência por meio de pagamento'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "name": "Hermes",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "pt-BR",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Vendas",
+        "columns": [
+          {
+            "name": "id_pedido",
+            "dataType": "string",
+            "sourceColumn": "id_pedido",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "id_produto",
+            "dataType": "string",
+            "sourceColumn": "id_produto",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "valor_centavos",
+            "dataType": "int64",
+            "sourceColumn": "valor_centavos",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Vendas",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fonte = Odbc.Query(\"dsn=\" & DsnHermes, \"SELECT id_pedido, id_produto, valor_centavos FROM pbi_vendas\"),",
+                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"id_pedido\", type text}, {\"id_produto\", type text}, {\"valor_centavos\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Valor das vendas",
+            "expression": "DIVIDE(SUM(Vendas[valor_centavos]), 100)",
+            "formatString": "\"R$\" #,0.00"
+          },
+          {
+            "name": "Pedidos com vendas",
+            "expression": "DISTINCTCOUNT(Vendas[id_pedido])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Registros de venda",
+            "expression": "COUNTROWS(Vendas)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Valor médio por pedido",
+            "expression": "DIVIDE([Valor das vendas], [Pedidos com vendas])",
+            "formatString": "\"R$\" #,0.00"
+          }
+        ]
+      },
+      {
+        "name": "Pedidos",
+        "columns": [
+          {
+            "name": "id_pedido",
+            "dataType": "string",
+            "sourceColumn": "id_pedido",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "data_aprovacao",
+            "dataType": "dateTime",
+            "sourceColumn": "data_aprovacao",
+            "summarizeBy": "none",
+            "formatString": "Short Date"
+          },
+          {
+            "name": "regiao",
+            "dataType": "string",
+            "sourceColumn": "regiao",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "uf",
+            "dataType": "string",
+            "sourceColumn": "uf",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cidade",
+            "dataType": "string",
+            "sourceColumn": "cidade",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cidade_uf",
+            "dataType": "string",
+            "sourceColumn": "cidade_uf",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pagamento",
+            "dataType": "string",
+            "sourceColumn": "pagamento",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Pedidos",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fonte = Odbc.Query(\"dsn=\" & DsnHermes, \"SELECT id_pedido, data_aprovacao, regiao, uf, cidade, cidade_uf, pagamento FROM pbi_pedidos\"),",
+                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"id_pedido\", type text}, {\"data_aprovacao\", type date}, {\"regiao\", type text}, {\"uf\", type text}, {\"cidade\", type text}, {\"cidade_uf\", type text}, {\"pagamento\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Produtos",
+        "columns": [
+          {
+            "name": "id_produto",
+            "dataType": "string",
+            "sourceColumn": "id_produto",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "categoria",
+            "dataType": "string",
+            "sourceColumn": "categoria",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Produtos",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fonte = Odbc.Query(\"dsn=\" & DsnHermes, \"SELECT id_produto, categoria FROM pbi_produtos\"),",
+                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"id_produto\", type text}, {\"categoria\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Calendario",
+        "columns": [
+          {
+            "name": "data_aprovacao",
+            "dataType": "dateTime",
+            "sourceColumn": "data_aprovacao",
+            "summarizeBy": "none",
+            "formatString": "Short Date"
+          },
+          {
+            "name": "ano",
+            "dataType": "int64",
+            "sourceColumn": "ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ano_mes",
+            "dataType": "string",
+            "sourceColumn": "ano_mes",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Calendario",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fonte = Odbc.Query(\"dsn=\" & DsnHermes, \"SELECT data_aprovacao, ano, ano_mes FROM pbi_calendario\"),",
+                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"data_aprovacao\", type date}, {\"ano\", Int64.Type}, {\"ano_mes\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "name": "DsnHermes",
+        "kind": "m",
+        "expression": "\"HermesSQLite\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "VendaPedido",
+        "fromTable": "Vendas",
+        "fromColumn": "id_pedido",
+        "toTable": "Pedidos",
+        "toColumn": "id_pedido"
+      },
+      {
+        "name": "VendaProduto",
+        "fromTable": "Vendas",
+        "fromColumn": "id_produto",
+        "toTable": "Produtos",
+        "toColumn": "id_produto"
+      },
+      {
+        "name": "PedidoData",
+        "fromTable": "Pedidos",
+        "fromColumn": "data_aprovacao",
+        "toTable": "Calendario",
+        "toColumn": "data_aprovacao"
+      }
+    ]
+  }
+}
