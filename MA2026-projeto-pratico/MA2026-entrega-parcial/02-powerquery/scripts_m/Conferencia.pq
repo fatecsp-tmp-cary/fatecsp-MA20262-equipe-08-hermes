@@ -1,3 +1,4 @@
+// Conferencia
 let
         Bases = {{"Clientes", Clientes, null}, {"Produtos", Produtos, null}, {"Pedidos", Pedidos, null}, {"Itens", Itens, "valor"}, {"Pagamentos", Pagamentos, "valor_pago"}},
         Linhas = List.Transform(Bases, (base) =>
