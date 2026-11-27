@@ -1,6 +1,6 @@
 # Modelo do Power BI
 
-As cinco consultas importam views da Etapa IV por uma conexão ODBC. O [script de conexão](../Testar-ConexaoSQLite.ps1) informa o caminho do SQLite da cópia local. Os valores monetários entram em centavos inteiros e as medidas convertem para reais.
+As cinco consultas importam views da Etapa IV por uma conexão ODBC. O [README](../README.md) documenta a configuração do banco na cópia local. Os valores monetários entram em centavos inteiros e as medidas convertem para reais.
 
 ```mermaid
 erDiagram
@@ -20,4 +20,6 @@ erDiagram
 
 A filtragem parte do lado 1 das relações. Categoria filtra a fato de itens. A análise de pagamentos usa dimensões de pedido, data e localidade. Os filtros de UF, status, mês, categoria, região e cidade sincronizam as páginas que contêm o respectivo campo. A página de conferência fica fora desses grupos.
 
-[Medidas finais](../dax/medidas_finais.dax) · [Consultas de validação](../validacao.dax)
+[Medidas finais](../dax/medidas_finais.dax) · [Consultas de validação](../evidencias/validacao.dax)
+
+![Relacionamentos do modelo](diagrama_modelo.png)
