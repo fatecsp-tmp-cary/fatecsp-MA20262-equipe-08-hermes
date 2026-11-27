@@ -1,12 +1,7 @@
 section Section1;
 
-// Intervalo nomeado ConfiguracaoHermes (Configuracao!B2).
-shared pPastaDados =
-    let
-        Pasta = Text.Trim(Excel.CurrentWorkbook(){[Name = "ConfiguracaoHermes"]}[Content]{0}[Column1])
-    in
-        if Pasta = "" then error "Informe a pasta dos arquivos de origem em ConfiguracaoHermes."
-        else Text.TrimEnd(Pasta, {"\", "/"}) & "\";
+// Ajuste o parâmetro no Editor do Power Query; o caminho precisa terminar em barra.
+shared pPastaDados = "C:\dados\Hermes\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true];
 
 LerAba = (arquivo as text, aba as text) as table =>
     let

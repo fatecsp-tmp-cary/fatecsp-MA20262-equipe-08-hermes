@@ -12,7 +12,7 @@ from tempfile import mkstemp
 from openpyxl import load_workbook
 
 HERE = Path(__file__).resolve().parent
-SOURCE = HERE.parents[1] / "MA2026-entrega-parcial" / "02-powerquery" / "Versao1_PowerQuery.xlsx"
+SOURCE = HERE.parents[1] / "MA2026-entrega-parcial" / "02-powerquery" / "Hermes_02_PowerQuery.xlsx"
 
 TABELAS = (
     ("cliente", "D_clientes", "id_cliente cep cidade uf", "Lista de clientes.xlsx",
