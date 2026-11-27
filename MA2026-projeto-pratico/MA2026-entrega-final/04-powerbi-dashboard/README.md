@@ -3,7 +3,7 @@
 Abra [Hermes.pbip](Hermes.pbip) no Power BI Desktop. O projeto lê apenas as views do [SQLite da Etapa IV](../02-bancodedados-sql/README.md).
 
 1. No PowerShell de 64 bits, execute `./Testar-ConexaoSQLite.ps1` na pasta do painel. O script verifica as cinco views e imprime a conexão direta com o banco local. Se o DSN de usuário `HermesSQLite` já aponta para o banco desta cópia, mantenha o parâmetro padrão. Em caso de erro `HY000`, `IM006` ou `IM002`, use **Transformar dados > Editar parâmetros** e cole a última linha da saída em `pConexaoODBC`. A conexão direta usa o driver SQLite3 de 64 bits e abre o banco em modo somente leitura.
-2. Abra o projeto e atualize o modelo. Confira as [medidas](medidas.dax) e execute [validacao.dax](validacao.dax) na exibição de consultas DAX.
+2. Abra o projeto e atualize o modelo. Confira as [medidas](dax/medidas_finais.dax) e execute [validacao.dax](validacao.dax) na exibição de consultas DAX.
 3. Confira filtros de status, UF e categoria, e use o detalhamento de UF a partir do gráfico da visão geral.
 4. Salve em `Hermes_Dashboard.pbix` e exporte as páginas em `Hermes_Dashboard.pdf`.
 

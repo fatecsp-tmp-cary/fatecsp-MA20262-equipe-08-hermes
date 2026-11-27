@@ -1,8 +1,0 @@
-Valor das vendas = DIVIDE(SUM(Vendas[valor_centavos]), 100)
-Pedidos com vendas = DISTINCTCOUNT(Vendas[id_pedido])
-Registros de venda = COUNTROWS(Vendas)
-Valor médio por pedido = DIVIDE([Valor das vendas], [Pedidos com vendas])
-Frete = DIVIDE(SUM(Vendas[frete_centavos]), 100)
-Pedidos com pagamento = DISTINCTCOUNT(Pagamentos[id_pedido])
-Registros de pagamento = COUNTROWS(Pagamentos)
-Valor pago = DIVIDE(SUM(Pagamentos[valor_pago_centavos]), 100)
