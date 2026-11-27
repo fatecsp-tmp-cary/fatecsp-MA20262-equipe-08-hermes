@@ -1,6 +1,6 @@
 # Etapa III · Power Pivot
 
-Use as tabelas de [Versao1_PowerQuery.xlsx](../02-powerquery/Versao1_PowerQuery.xlsx) como entrada do modelo. [Modelo.m](Modelo.m) define as consultas de entrada e o calendário. Configure o intervalo nomeado `ArquivoEtapa2` com o caminho da pasta de trabalho da Etapa II e carregue as tabelas como conexão no Modelo de Dados. Mantenha os filtros unidirecionais do lado 1 para o lado N. O calendário contínuo usa a data da compra e deve ser marcado como tabela de datas.
+Abra [Hermes_03_PowerPivot.xlsx](Hermes_03_PowerPivot.xlsx). As consultas leem as tabelas salvas de [Hermes_02_PowerQuery.xlsx](../02-powerquery/Hermes_02_PowerQuery.xlsx). Em outro computador, ajuste `pArquivoEtapa2` no Editor do Power Query e atualize a pasta de trabalho. [Modelo.m](Modelo.m) reúne o código M, com expressões individuais em [scripts_m/](scripts_m/).
 
 | Lado 1 | Lado N | Coluna |
 | --- | --- | --- |
@@ -21,8 +21,8 @@ Use as tabelas de [Versao1_PowerQuery.xlsx](../02-powerquery/Versao1_PowerQuery.
 | São Paulo (UF) | R$ 5.202.955,05 | 41.375 |
 | Beleza e saúde, todas as UFs | R$ 1.258.681,34 | 8.836 |
 
-O ticket médio geral é R$ 137,75. Para conferir, mostre Valor dos produtos e Pedidos com itens na tabela dinâmica e aplique filtros de UF, categoria e status. O arquivo `Versao2_PowerPivot.xlsx` ainda contém o modelo anterior. A migração das relações e medidas e a execução no Excel permanecem pendentes.
+O ticket médio geral é R$ 137,75. A aba **Validacao** executa os quatro recortes no modelo de dados com fórmulas de cubo. Os resultados nativos coincidiram com o SQLite e estão em [Validacao.csv](evidencias/Validacao.csv). Veja o [diagrama e grãos](docs/modelo_relacional.md).
 
-Referência de modelagem e validação: Guia III, pp. 13–19 e 20–32.
+[Guia individual da Etapa III, pp. 13–32 e 35–36](../04-documentacao/guias/FatecSP_MA_Guia_Etapa3_PowerPivot_CafeData_v0.pdf#page=13)
 
-Crie a aba **Conferencia** com uma tabela dinâmica sem filtros. Inclua as três medidas `Conf` de [dax/medidas_preliminares.dax](dax/medidas_preliminares.dax), que devem resultar em zero, e confira os indicadores gerais da tabela acima. O teste equivalente no SQLite retornou zero para as três relações.
+A aba **Conferencia** contém uma tabela dinâmica sem filtros com 11 medidas explícitas. Os três controles de integridade retornaram zero no Excel. O calendário contínuo tem 774 datas e se relaciona com os pedidos pela data da compra. A marcação formal como tabela de datas ainda está pendente.

@@ -1,7 +1,7 @@
 section Section1;
 
-// Intervalo nomeado ArquivoEtapa2, com o caminho de Versao1_PowerQuery.xlsx.
-shared pArquivoEtapa2 = Text.Trim(Excel.CurrentWorkbook(){[Name="ArquivoEtapa2"]}[Content]{0}[Column1]);
+// Informe o caminho absoluto do XLSX salvo na Etapa II.
+shared pArquivoEtapa2 = "C:\dados\Hermes_02_PowerQuery.xlsx" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true];
 
 Etapa2 = Excel.Workbook(File.Contents(pArquivoEtapa2), null, true);
 LerTabela = (nome as text, tipos as list) as table =>
