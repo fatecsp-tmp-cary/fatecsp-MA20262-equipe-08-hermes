@@ -1,0 +1,8 @@
+Valor dos produtos := SUM(F_vendas[valor])
+Itens := COUNTROWS(F_vendas)
+Pedidos com itens := DISTINCTCOUNT(F_vendas[id_pedido])
+Valor médio por pedido := DIVIDE([Valor dos produtos], [Pedidos com itens])
+Frete := SUM(F_vendas[frete])
+Valor pago := SUM(D_pagamentos[valor_pago])
+Registros de pagamento := COUNTROWS(D_pagamentos)
+Pedidos com pagamento := DISTINCTCOUNT(D_pagamentos[id_pedido])
