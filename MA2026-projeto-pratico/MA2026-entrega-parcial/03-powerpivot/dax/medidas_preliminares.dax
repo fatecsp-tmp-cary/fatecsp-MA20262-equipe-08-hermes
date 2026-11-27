@@ -6,3 +6,7 @@ Frete := SUM(F_vendas[frete])
 Valor pago := SUM(D_pagamentos[valor_pago])
 Registros de pagamento := COUNTROWS(D_pagamentos)
 Pedidos com pagamento := DISTINCTCOUNT(D_pagamentos[id_pedido])
+
+Conf Itens sem pedido := COUNTROWS(EXCEPT(DISTINCT(F_vendas[id_pedido]), DISTINCT(D_pedidos[id_pedido]))) + 0
+Conf Itens sem produto := COUNTROWS(EXCEPT(DISTINCT(F_vendas[id_produto]), DISTINCT(D_categorias[id_produto]))) + 0
+Conf Pagamentos sem pedido := COUNTROWS(EXCEPT(DISTINCT(D_pagamentos[id_pedido]), DISTINCT(D_pedidos[id_pedido]))) + 0

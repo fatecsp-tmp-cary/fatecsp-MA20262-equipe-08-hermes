@@ -12,7 +12,7 @@ Use as tabelas de [Versao1_PowerQuery.xlsx](../02-powerquery/Versao1_PowerQuery.
 
 `F_vendas` guarda uma linha por pedido e item. `D_pagamentos` guarda uma linha por pedido e pagamento. Categoria filtra apenas os itens. Data, status e localidade podem filtrar as duas tabelas de transações pelo pedido. A cidade é analisada com a UF para distinguir nomes iguais.
 
-[Teste as medidas DAX](medidas.dax) na tabela dinâmica e confronte os resultados com as seguintes referências do SQLite.
+[Teste as medidas DAX](dax/medidas_preliminares.dax) na tabela dinâmica e confronte os resultados com as seguintes referências do SQLite.
 
 | Recorte | Valor em produtos | Pedidos com itens |
 | --- | ---: | ---: |
@@ -24,3 +24,5 @@ Use as tabelas de [Versao1_PowerQuery.xlsx](../02-powerquery/Versao1_PowerQuery.
 O ticket médio geral é R$ 137,75. Para conferir, mostre Valor dos produtos e Pedidos com itens na tabela dinâmica e aplique filtros de UF, categoria e status. O arquivo `Versao2_PowerPivot.xlsx` ainda contém o modelo anterior. A migração das relações e medidas e a execução no Excel permanecem pendentes.
 
 Referência de modelagem e validação: Guia III, pp. 13–19 e 20–32.
+
+Crie a aba **Conferencia** com uma tabela dinâmica sem filtros. Inclua as três medidas `Conf` de [dax/medidas_preliminares.dax](dax/medidas_preliminares.dax), que devem resultar em zero, e confira os indicadores gerais da tabela acima. O teste equivalente no SQLite retornou zero para as três relações.
