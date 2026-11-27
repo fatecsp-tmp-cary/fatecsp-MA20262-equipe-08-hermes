@@ -82,7 +82,7 @@ def pedido(line, key, customer, status, purchase, approved):
 
 def produto(line, key, category):
     label = category.strip().replace("_", " ").lower() if category else ""
-    return key, label or "Sem categoria"
+    return key, "Sem categoria" if label in ("", "sem categoria") else label
 
 
 def item_pedido(line, order, item, product, seller, price, freight):

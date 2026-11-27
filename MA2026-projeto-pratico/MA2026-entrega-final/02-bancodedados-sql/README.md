@@ -44,5 +44,8 @@ As views `pbi_*` fornecem pedidos com localidade, itens, pagamentos, produtos e 
 | Lançamentos de pagamento | 103.886 |
 | Valor pago | R$ 16.008.872,12 |
 | Dias no calendário | 774 |
+| Itens sem categoria | 1.603 |
 
 Referência de modelagem, carga e conferência: Guia IV, pp. 38–48 e 55–56.
+
+A carga das abas brutas e a da Etapa II foram comparadas nos dois sentidos com `EXCEPT` nas cinco tabelas. Todas as linhas coincidiram.
