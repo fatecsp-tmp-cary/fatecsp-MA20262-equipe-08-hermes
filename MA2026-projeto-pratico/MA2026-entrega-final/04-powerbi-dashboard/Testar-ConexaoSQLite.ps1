@@ -1,5 +1,5 @@
-﻿param(
-    [string]$Banco = (Join-Path $PSScriptRoot '../02-bancodedados-sql/hermes.db')
+param(
+    [string]$Banco = (Join-Path $PSScriptRoot '../../MA2026-entrega-parcial/05-sql/hermes.db')
 )
 
 $ErrorActionPreference = 'Stop'

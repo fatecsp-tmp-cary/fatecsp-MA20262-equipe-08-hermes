@@ -12,7 +12,7 @@ from tempfile import mkstemp
 from openpyxl import load_workbook
 
 HERE = Path(__file__).resolve().parent
-SOURCE = HERE.parents[1] / "MA2026-entrega-parcial" / "02-powerquery" / "Hermes_02_PowerQuery.xlsx"
+SOURCE = HERE.parent / "02-powerquery" / "Hermes_02_PowerQuery.xlsx"
 
 TABELAS = (
     ("cliente", "D_clientes", "id_cliente cep cidade uf", "Lista de clientes.xlsx",
@@ -160,7 +160,7 @@ def main():
         db = sqlite3.connect(staged)
         try:
             db.execute("PRAGMA foreign_keys = ON")
-            for script in ("01_esquema.sql", "02_views.sql"):
+            for script in ("hermes_ddl.sql", "hermes_views.sql"):
                 db.executescript((HERE / script).read_text(encoding="utf-8-sig"))
             result = load(db, source, raw=args.dados is not None)
         finally:

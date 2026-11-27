@@ -1,6 +1,6 @@
 # Etapa V · Painel Hermes
 
-Abra [Hermes.pbip](Hermes.pbip) no Power BI Desktop. O projeto lê apenas as views do [SQLite da Etapa IV](../02-bancodedados-sql/README.md).
+Abra [Hermes.pbip](Hermes.pbip) no Power BI Desktop. O projeto lê apenas as views do [SQLite da Etapa IV](../../MA2026-entrega-parcial/05-sql/README.md).
 
 1. No PowerShell de 64 bits, execute `./Testar-ConexaoSQLite.ps1` na pasta do painel. O script verifica as cinco views e imprime a conexão direta com o banco local. Se o DSN de usuário `HermesSQLite` já aponta para o banco desta cópia, mantenha o parâmetro padrão. Em caso de erro `HY000`, `IM006` ou `IM002`, use **Transformar dados > Editar parâmetros** e cole a última linha da saída em `pConexaoODBC`. A conexão direta usa o driver SQLite3 de 64 bits e abre o banco em modo somente leitura.
 2. Abra o projeto e atualize o modelo. Confira as [medidas](dax/medidas_finais.dax) e execute [validacao.dax](validacao.dax) na exibição de consultas DAX.
@@ -40,7 +40,7 @@ Execute cada bloco de `validacao.dax` e compare as linhas pelas respectivas chav
 
 | Recorte no DAX | Evidência SQL |
 | --- | --- |
-| Região e UF | [Q1](../02-bancodedados-sql/evidencias/q1.csv) |
-| UF e categoria | [Q3](../02-bancodedados-sql/evidencias/q3.csv) |
-| Meio de pagamento | [Q4](../02-bancodedados-sql/evidencias/q4.csv) |
-| Status do pedido | [Q5](../02-bancodedados-sql/evidencias/q5.csv) |
+| Região e UF | [Q1](../../MA2026-entrega-parcial/05-sql/evidencias/q1.csv) |
+| UF e categoria | [Q3](../../MA2026-entrega-parcial/05-sql/evidencias/q3.csv) |
+| Meio de pagamento | [Q4](../../MA2026-entrega-parcial/05-sql/evidencias/q4.csv) |
+| Status do pedido | [Q5](../../MA2026-entrega-parcial/05-sql/evidencias/q5.csv) |

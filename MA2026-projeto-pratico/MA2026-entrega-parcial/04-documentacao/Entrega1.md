@@ -23,7 +23,7 @@ A análise considera todos os pedidos com itens, com filtro pelo status original
 | I · Excel | [Planilha e auditoria](../01-excel/README.md) com origem, tabela tratada, cadastros e auditoria. |
 | II · Power Query | [Consultas e carga](../02-powerquery/README.md) com chaves preservadas, rejeições e totais. |
 | III · Power Pivot | [Modelo e medidas](../03-powerpivot/README.md) com grão, relações e resultados esperados. |
-| IV · SQL | [Banco e consultas](../../MA2026-entrega-final/02-bancodedados-sql/README.md) com DER, DDL, carga e cinco análises. |
+| IV · SQL | [Banco e consultas](../05-sql/README.md) com DER, DDL, carga e cinco análises. |
 | V · Power BI | [Projeto do painel](../../MA2026-entrega-final/04-powerbi-dashboard/README.md) com conexão ao SQLite, filtros e conferência. |
 
 As etapas de VBA e API ficaram fora do escopo. A organização das pastas segue a estrutura já usada pelo repositório. Os cinco guias individuais definem os entregáveis e os critérios de validação. O Guia de Orientação e Evolução do Projeto Evolutivo de Dados está obsoleto. O projeto adapta os exemplos CaféData à base Olist.
