@@ -1,21 +1,23 @@
-# Etapa IV · SQLite
+# Hermes · Varejo | Etapa IV · SQLite
 
-O script [carregar.py](carregar.py) executa o DDL e as views e insere os dados usando DML parametrizado. A entrada da carga é a saída salva da [Etapa II](../02-powerquery/README.md). Valores monetários são gravados em centavos inteiros.
+O banco persiste a saída tratada da [Etapa II](../02-powerquery/README.md) e fornece as views da Etapa V. Os valores monetários usam centavos inteiros. Os CSVs em [csv/](csv/) representam as cinco tabelas da carga validada, com valores já convertidos para o formato do banco. `carga.csv` registra os totais de origem e o SHA-256 da versão da planilha usada para a carga publicada.
 
-## Executar
+## Recriar um banco vazio
 
-Na pasta desta etapa, com Python 3.11+ e SQLite 3.37+:
+Entre na pasta desta etapa e use o console `sqlite3` 3.37 ou posterior. Escolha um nome ainda inexistente para o arquivo.
 
 ```sh
-python -m pip install -r requirements.txt
-python carregar.py
-sqlite3 -header hermes.db < hermes_conferencia.sql
-sqlite3 -header hermes.db < hermes_consultas.sql
+sqlite3 -bail hermes-recriado.db ".read hermes_ddl.sql" ".read hermes_carga.sql" ".read hermes_views.sql"
+sqlite3 -header hermes-recriado.db ".read hermes_conferencia.sql"
+sqlite3 -header hermes-recriado.db ".read hermes_consultas.sql"
 ```
 
-`python carregar.py --fonte CAMINHO --saida CAMINHO` aceita uma cópia da Etapa II. `--dados PASTA` carrega as abas brutas dos cinco XLSX para uma validação independente. A carga gera o banco temporariamente, verifica integridade e totais e só então substitui a saída. Feche o banco em outros aplicativos antes de recarregar.
+Na conferência, a integridade deve retornar `ok`, a inspeção de chaves estrangeiras deve retornar zero linhas e as diferenças de totais e calendário devem ser zero.
 
 ## DER
+
+![Diagrama entidade-relacionamento](docs/diagrama_er.png)
+
 
 ```mermaid
 erDiagram
@@ -46,8 +48,8 @@ As views `pbi_*` fornecem pedidos com localidade, itens, pagamentos, produtos e 
 | Dias no calendário | 774 |
 | Itens sem categoria | 1.603 |
 
-[Guia individual da Etapa IV, pp. 38–48 e 55–56](../04-documentacao/guias/FatecSP_MA_Guia_Etapa5_SQL_CafeData.pdf#page=38)
+Referência externa: Guia Prático da Etapa IV, pp. 38–48 e 55–56.
 
 A carga das abas brutas e a da Etapa II foram comparadas nos dois sentidos com `EXCEPT` nas cinco tabelas. Todas as linhas coincidiram no SQLite 3.50.4. As cinco consultas e os quatro resultados de conferência também reproduziram os CSVs versionados. O desempate em rankings usa as chaves geográficas, e a consulta de cidades retorna as 20 primeiras linhas.
 
-Os resultados das cinco consultas analíticas e das verificações de integridade, chaves, totais e calendário estão em [evidencias/](evidencias/). Os CSVs foram exportados do banco versionado, na ordem dos comandos de cada script.
+Os resultados das cinco consultas analíticas e das verificações de integridade, chaves, totais e calendário estão em [evidencias/](evidencias/), junto com a [estrutura das tabelas](evidencias/estrutura.png) e o [plano de Q5](evidencias/plano_q5.png). Os CSVs foram exportados do banco versionado, na ordem dos comandos de cada script.
