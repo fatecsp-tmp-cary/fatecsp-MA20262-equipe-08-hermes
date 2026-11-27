@@ -21,7 +21,7 @@ Abra [Hermes_03_PowerPivot.xlsx](Hermes_03_PowerPivot.xlsx). As consultas leem a
 | São Paulo (UF) | R$ 5.202.955,05 | 41.375 |
 | Beleza e saúde, todas as UFs | R$ 1.258.681,34 | 8.836 |
 
-O ticket médio geral é R$ 137,75. A aba **Validacao** executa os quatro recortes no modelo de dados com fórmulas de cubo. Os resultados nativos coincidiram com o SQLite e estão em [Validacao.csv](evidencias/Validacao.csv). Veja o [diagrama e grãos](docs/modelo_relacional.md).
+O ticket médio geral é R$ 137,75. A aba **Validacao** executa os quatro recortes no modelo de dados com fórmulas de cubo. Os resultados nativos coincidiram com o SQLite e estão em [Validacao.csv](evidencias/Validacao.csv). Veja o [diagrama e grãos](docs/modelo_relacional.md) e as exportações nativas das abas [Validacao](evidencias/validacao.png) e [Conferencia](evidencias/conferencia.png).
 
 Referência externa: Guia Prático da Etapa III, pp. 13–36.
 
