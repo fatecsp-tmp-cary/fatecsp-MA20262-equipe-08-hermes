@@ -15,6 +15,7 @@ Abra [Hermes.pbip](Hermes.pbip) no Power BI Desktop. O projeto lê apenas as vie
 | Cidades e categorias | Quais cidades e categorias lideram no recorte selecionado? |
 | Pagamentos | Quantos pedidos usaram cada meio e quanto foi pago? |
 | Detalhe da UF | Como valor e pedidos se distribuem dentro da UF? |
+| Conferência (oculta) | Quais valores devem ser comparados com o SQLite? |
 
 A visão geral considera todos os pedidos que têm itens e permite delimitar a análise por status. A página de pagamentos usa lançamentos por pedido e sequência. Um pedido pode ser contado em mais de um meio. Frete e valor pago são medidas distintas do valor em produtos.
 
@@ -29,6 +30,17 @@ A visão geral considera todos os pedidos que têm itens e permite delimitar a a
 | Valor em produtos em SP | R$ 5.202.955,05 |
 | Valor pago no cartão de crédito | R$ 12.542.084,19 |
 
-O PDF de conferência registra os resultados SQL. A conexão direta foi verificada nas cinco views. A atualização do PBIP, a execução das consultas DAX e a conferência dos visuais ainda precisam de teste nativo com essa conexão. O guia pede o PBIX e a exportação PDF nativa.
+O PDF de conferência registra os resultados SQL. A conexão direta foi verificada nas cinco views. A carga e as medidas gerais foram executadas no Desktop na revisão anterior. A nova página e os quatro batimentos abaixo aguardam execução nativa. O guia pede o PBIX e a exportação PDF nativa.
 
 Referência de conexão, interação e validação: Guia V, pp. 11–20, 41–44 e 52–56.
+
+## Batimento com SQL
+
+Execute cada bloco de `validacao.dax` e compare as linhas pelas respectivas chaves. A ordem das linhas pode variar.
+
+| Recorte no DAX | Evidência SQL |
+| --- | --- |
+| Região e UF | [Q1](../02-bancodedados-sql/evidencias/q1.csv) |
+| UF e categoria | [Q3](../02-bancodedados-sql/evidencias/q3.csv) |
+| Meio de pagamento | [Q4](../02-bancodedados-sql/evidencias/q4.csv) |
+| Status do pedido | [Q5](../02-bancodedados-sql/evidencias/q5.csv) |

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "39ab8c08370b49bfa1a2",
+  "position": {
+    "x": 22,
+    "y": 360,
+    "z": 100,
+    "height": 315,
+    "width": 1234,
+    "tabOrder": 360
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagamentos"
+                    }
+                  },
+                  "Property": "forma_pagamento"
+                }
+              },
+              "queryRef": "Pagamentos.forma_pagamento",
+              "nativeQueryRef": "forma_pagamento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagamentos"
+                    }
+                  },
+                  "Property": "Pedidos com pagamento"
+                }
+              },
+              "queryRef": "Pagamentos.Pedidos com pagamento",
+              "nativeQueryRef": "Pedidos com pagamento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagamentos"
+                    }
+                  },
+                  "Property": "Registros de pagamento"
+                }
+              },
+              "queryRef": "Pagamentos.Registros de pagamento",
+              "nativeQueryRef": "Registros de pagamento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pagamentos"
+                    }
+                  },
+                  "Property": "Valor pago"
+                }
+              },
+              "queryRef": "Pagamentos.Valor pago",
+              "nativeQueryRef": "Valor pago"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Conferência por meio de pagamento'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

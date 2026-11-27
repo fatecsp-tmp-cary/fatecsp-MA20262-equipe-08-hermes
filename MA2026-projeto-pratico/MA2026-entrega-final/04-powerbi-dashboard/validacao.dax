@@ -24,3 +24,21 @@ SUMMARIZECOLUMNS (
     "Registros de pagamento", [Registros de pagamento],
     "Valor pago", [Valor pago]
 )
+
+// Q1: vendas por região e UF.
+EVALUATE
+SUMMARIZECOLUMNS (
+    Pedidos[regiao], Pedidos[uf],
+    "Pedidos", [Pedidos com vendas],
+    "Itens", [Registros de venda],
+    "Valor", [Valor das vendas]
+)
+
+// Q3: vendas por UF e categoria.
+EVALUATE
+SUMMARIZECOLUMNS (
+    Pedidos[uf], Produtos[categoria],
+    "Itens", [Registros de venda],
+    "Pedidos", [Pedidos com vendas],
+    "Valor", [Valor das vendas]
+)

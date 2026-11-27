@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Base consolidada da entrega parcial · 10.226 linhas de item a menos que a origem Olist.",
+                    "value": "Base Olist reconciliada com a origem no grão de item do pedido.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "13px",
