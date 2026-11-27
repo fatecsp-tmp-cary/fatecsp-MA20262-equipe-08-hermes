@@ -25,4 +25,4 @@ O ticket médio geral é R$ 137,75. A aba **Validacao** executa os quatro recort
 
 Referência externa: Guia Prático da Etapa III, pp. 13–36.
 
-A aba **Conferencia** contém uma tabela dinâmica sem filtros com 11 medidas explícitas. Os três controles de integridade retornaram zero no Excel. O calendário contínuo tem 774 datas e se relaciona com os pedidos pela data da compra. A marcação formal como tabela de datas ainda está pendente.
+A aba **Conferencia** contém uma tabela dinâmica sem filtros com 11 medidas explícitas. Os três controles de integridade retornaram zero no Excel. O calendário contínuo tem 774 datas e se relaciona com os pedidos pela data da compra. A tabela `Calendario` está marcada no Power Pivot como tabela de datas pela coluna `data_compra`. Consulte a [exibição do diagrama](evidencias/diagrama.png), as [relações ativas](evidencias/gerenciar_relacoes.png) e as [medidas do modelo](evidencias/gerenciar_medidas.png).
