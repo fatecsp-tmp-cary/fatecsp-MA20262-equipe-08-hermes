@@ -13,7 +13,7 @@ Os valores decimais de origem usam ponto e são convertidos com localidade `en-U
 | D_categorias | Produto | 32.951 |
 | Rejeitados | Ocorrência na origem | 0 |
 
-Os itens somam R$ 13.591.643,70 em produtos e R$ 2.251.909,54 em frete. Os pagamentos somam R$ 16.008.872,12 no recorte completo da tabela de pagamentos. A atualização anterior no Excel Desktop reproduziu essas contagens e valores, com zero rejeições. Esta revisão alterou o parâmetro de origem e preservou as tabelas salvas.
+Os itens somam R$ 13.591.643,70 em produtos e R$ 2.251.909,54 em frete. Os pagamentos somam R$ 16.008.872,12 no recorte completo da tabela de pagamentos. As sete consultas de saída foram atualizadas no Excel Desktop com o parâmetro desta revisão. As contagens e os totais reconciliaram com as evidências publicadas, com zero rejeições.
 
 Referência externa: Guia Prático da Etapa II, pp. 4–6 e 31–36.
 
