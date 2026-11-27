@@ -49,3 +49,5 @@ As views `pbi_*` fornecem pedidos com localidade, itens, pagamentos, produtos e 
 Referência de modelagem, carga e conferência: Guia IV, pp. 38–48 e 55–56.
 
 A carga das abas brutas e a da Etapa II foram comparadas nos dois sentidos com `EXCEPT` nas cinco tabelas. Todas as linhas coincidiram.
+
+Os resultados das cinco consultas analíticas e das verificações de integridade, chaves, totais e calendário estão em [evidencias/](evidencias/). Os CSVs foram exportados do banco versionado, na ordem dos comandos de cada script.
