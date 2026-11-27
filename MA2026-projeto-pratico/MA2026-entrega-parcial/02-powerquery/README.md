@@ -16,3 +16,5 @@ Abra [Versao1_PowerQuery.xlsx](Versao1_PowerQuery.xlsx). Em **Configuracao**, B2
 Os itens somam R$ 13.591.643,70 em produtos e R$ 2.251.909,54 em frete. Os pagamentos somam R$ 16.008.872,12 no recorte completo da tabela de pagamentos. As tabelas salvas foram materializadas a partir dos cinco XLSX e conferidas em SQLite. O Excel Desktop abriu a planilha corrigida sem reparo. A execução nativa do M em **Atualizar Tudo** ainda precisa ser conferida.
 
 Referência de entrega e validação: Guia II, pp. 4–6 e 31–36.
+
+As expressões por consulta estão em [scripts_m/](scripts_m/). As funções auxiliares e dependências estão no módulo completo `Consultas.m`. A [fato tratada](dados_limpos/F_vendas.csv) e a [conferência](evidencias/Conferencia.csv) foram exportadas das tabelas salvas no XLSX.
