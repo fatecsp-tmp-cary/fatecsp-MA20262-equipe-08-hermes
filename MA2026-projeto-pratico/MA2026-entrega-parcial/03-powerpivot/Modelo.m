@@ -23,7 +23,7 @@ shared F_vendas = LerTabela("F_vendas", {{"id_pedido", type text}, {"id_item", I
     {"id_produto", type text}, {"valor", Currency.Type}, {"frete", Currency.Type}});
 
 shared D_pagamentos = LerTabela("D_pagamentos", {{"id_pedido", type text}, {"id_pagamento", Int64.Type},
-    {"forma_pagamento", type text}, {"valor_pago", Currency.Type}});
+    {"forma_pagamento", type text}, {"parcelas", Int64.Type}, {"valor_pago", Currency.Type}});
 
 shared Calendario =
     let

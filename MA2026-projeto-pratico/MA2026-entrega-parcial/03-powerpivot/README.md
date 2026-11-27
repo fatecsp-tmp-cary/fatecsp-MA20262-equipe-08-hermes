@@ -19,9 +19,8 @@ Use as tabelas de [Versao1_PowerQuery.xlsx](../02-powerquery/Versao1_PowerQuery.
 | Todos os status | R$ 13.591.643,70 | 98.666 |
 | Entregue | R$ 13.221.498,11 | 96.478 |
 | São Paulo (UF) | R$ 5.202.955,05 | 41.375 |
-| Beleza e saúde, todas as UFs | R$ 1.258.681,34 | Conferir com a consulta Q3 |
+| Beleza e saúde, todas as UFs | R$ 1.258.681,34 | 8.836 |
 
 O ticket médio geral é R$ 137,75. Para conferir, mostre Valor dos produtos e Pedidos com itens na tabela dinâmica e aplique filtros de UF, categoria e status. O arquivo `Versao2_PowerPivot.xlsx` ainda contém o modelo anterior. A migração das relações e medidas e a execução no Excel permanecem pendentes.
 
 Referência de modelagem e validação: Guia III, pp. 13–19 e 20–32.
-
