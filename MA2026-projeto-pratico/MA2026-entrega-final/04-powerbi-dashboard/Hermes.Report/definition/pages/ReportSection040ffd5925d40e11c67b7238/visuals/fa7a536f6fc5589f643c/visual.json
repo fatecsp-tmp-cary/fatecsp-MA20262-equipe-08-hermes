@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Pedidos"
+                      "Entity": "Pagamentos"
                     }
                   },
-                  "Property": "pagamento"
+                  "Property": "forma_pagamento"
                 }
               },
-              "queryRef": "Pedidos.pagamento",
-              "nativeQueryRef": "pagamento",
+              "queryRef": "Pagamentos.forma_pagamento",
+              "nativeQueryRef": "forma_pagamento",
               "active": true
             }
           ]
@@ -39,14 +39,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Vendas"
+                      "Entity": "Pagamentos"
                     }
                   },
-                  "Property": "Valor das vendas"
+                  "Property": "Valor pago"
                 }
               },
-              "queryRef": "Vendas.Valor das vendas",
-              "nativeQueryRef": "Valor das vendas"
+              "queryRef": "Pagamentos.Valor pago",
+              "nativeQueryRef": "Valor pago"
             }
           ]
         }
@@ -58,10 +58,10 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Vendas"
+                    "Entity": "Pagamentos"
                   }
                 },
-                "Property": "Valor das vendas"
+                "Property": "Valor pago"
               }
             },
             "direction": "Descending"
@@ -84,7 +84,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Valor das vendas associadas ao meio'"
+                  "Value": "'Valor pago associadas ao meio'"
                 }
               }
             }

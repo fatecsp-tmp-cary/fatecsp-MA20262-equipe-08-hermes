@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "5338041104916f56bc1c",
   "position": {
-    "x": 638,
+    "x": 520,
     "y": 96,
     "z": 100,
     "height": 80,
-    "width": 292,
-    "tabOrder": 10238
+    "width": 234,
+    "tabOrder": 10120
   },
   "visual": {
     "visualType": "slicer",
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Pedidos"
+                      "Entity": "Pagamentos"
                     }
                   },
-                  "Property": "pagamento"
+                  "Property": "forma_pagamento"
                 }
               },
-              "queryRef": "Pedidos.pagamento",
-              "nativeQueryRef": "pagamento",
+              "queryRef": "Pagamentos.forma_pagamento",
+              "nativeQueryRef": "forma_pagamento",
               "active": true
             }
           ]
@@ -62,7 +62,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Meio registrado'"
+                  "Value": "'Meio de pagamento'"
                 }
               }
             }

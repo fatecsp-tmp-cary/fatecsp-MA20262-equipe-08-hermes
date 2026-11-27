@@ -20,70 +20,56 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Pedidos"
+                      "Entity": "Pagamentos"
                     }
                   },
-                  "Property": "pagamento"
+                  "Property": "forma_pagamento"
                 }
               },
-              "queryRef": "Pedidos.pagamento",
-              "nativeQueryRef": "pagamento"
+              "queryRef": "Pagamentos.forma_pagamento",
+              "nativeQueryRef": "forma_pagamento"
             },
             {
               "field": {
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Vendas"
+                      "Entity": "Pagamentos"
                     }
                   },
-                  "Property": "Pedidos com vendas"
+                  "Property": "Pedidos com pagamento"
                 }
               },
-              "queryRef": "Vendas.Pedidos com vendas",
-              "nativeQueryRef": "Pedidos com vendas"
+              "queryRef": "Pagamentos.Pedidos com pagamento",
+              "nativeQueryRef": "Pedidos com pagamento"
             },
             {
               "field": {
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Vendas"
+                      "Entity": "Pagamentos"
                     }
                   },
-                  "Property": "Registros de venda"
+                  "Property": "Registros de pagamento"
                 }
               },
-              "queryRef": "Vendas.Registros de venda",
-              "nativeQueryRef": "Registros de venda"
+              "queryRef": "Pagamentos.Registros de pagamento",
+              "nativeQueryRef": "Registros de pagamento"
             },
             {
               "field": {
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Vendas"
+                      "Entity": "Pagamentos"
                     }
                   },
-                  "Property": "Valor das vendas"
+                  "Property": "Valor pago"
                 }
               },
-              "queryRef": "Vendas.Valor das vendas",
-              "nativeQueryRef": "Valor das vendas"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Vendas"
-                    }
-                  },
-                  "Property": "Valor médio por pedido"
-                }
-              },
-              "queryRef": "Vendas.Valor médio por pedido",
-              "nativeQueryRef": "Valor médio por pedido"
+              "queryRef": "Pagamentos.Valor pago",
+              "nativeQueryRef": "Valor pago"
             }
           ]
         }

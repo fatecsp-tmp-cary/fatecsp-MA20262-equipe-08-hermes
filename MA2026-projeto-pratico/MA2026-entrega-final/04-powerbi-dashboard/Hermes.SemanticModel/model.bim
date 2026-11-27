@@ -28,6 +28,20 @@
             "sourceColumn": "valor_centavos",
             "summarizeBy": "none",
             "isHidden": true
+          },
+          {
+            "name": "id_item",
+            "dataType": "int64",
+            "sourceColumn": "id_item",
+            "isHidden": true,
+            "summarizeBy": "none"
+          },
+          {
+            "name": "frete_centavos",
+            "dataType": "int64",
+            "sourceColumn": "frete_centavos",
+            "isHidden": true,
+            "summarizeBy": "none"
           }
         ],
         "partitions": [
@@ -38,8 +52,8 @@
               "type": "m",
               "expression": [
                 "let",
-                "    Fonte = Odbc.Query(\"dsn=\" & DsnHermes, \"SELECT id_pedido, id_produto, valor_centavos FROM pbi_vendas\"),",
-                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"id_pedido\", type text}, {\"id_produto\", type text}, {\"valor_centavos\", Int64.Type}}, \"en-US\")",
+                "    Fonte = Odbc.Query(pConexaoODBC, \"SELECT id_pedido, id_produto, valor_centavos, id_item, frete_centavos FROM pbi_vendas\"),",
+                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"id_pedido\", type text}, {\"id_produto\", type text}, {\"valor_centavos\", Int64.Type}, {\"id_item\", Int64.Type}, {\"frete_centavos\", Int64.Type}}, \"en-US\")",
                 "in",
                 "    Tipos"
               ]
@@ -66,6 +80,11 @@
             "name": "Valor médio por pedido",
             "expression": "DIVIDE([Valor das vendas], [Pedidos com vendas])",
             "formatString": "\"R$\" #,0.00"
+          },
+          {
+            "name": "Frete",
+            "expression": "DIVIDE(SUM(Vendas[frete_centavos]), 100)",
+            "formatString": "\"R$\" #,0.00"
           }
         ]
       },
@@ -80,11 +99,11 @@
             "isHidden": true
           },
           {
-            "name": "data_aprovacao",
+            "name": "data_compra",
             "dataType": "dateTime",
-            "sourceColumn": "data_aprovacao",
+            "sourceColumn": "data_compra",
             "summarizeBy": "none",
-            "formatString": "Short Date"
+            "formatString": "dd/MM/yyyy"
           },
           {
             "name": "regiao",
@@ -111,9 +130,9 @@
             "summarizeBy": "none"
           },
           {
-            "name": "pagamento",
+            "name": "status_pedido",
             "dataType": "string",
-            "sourceColumn": "pagamento",
+            "sourceColumn": "status_pedido",
             "summarizeBy": "none"
           }
         ],
@@ -125,8 +144,8 @@
               "type": "m",
               "expression": [
                 "let",
-                "    Fonte = Odbc.Query(\"dsn=\" & DsnHermes, \"SELECT id_pedido, data_aprovacao, regiao, uf, cidade, cidade_uf, pagamento FROM pbi_pedidos\"),",
-                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"id_pedido\", type text}, {\"data_aprovacao\", type date}, {\"regiao\", type text}, {\"uf\", type text}, {\"cidade\", type text}, {\"cidade_uf\", type text}, {\"pagamento\", type text}}, \"en-US\")",
+                "    Fonte = Odbc.Query(pConexaoODBC, \"SELECT id_pedido, data_compra, regiao, uf, cidade, cidade_uf, status_pedido FROM pbi_pedidos\"),",
+                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"id_pedido\", type text}, {\"data_compra\", type date}, {\"regiao\", type text}, {\"uf\", type text}, {\"cidade\", type text}, {\"cidade_uf\", type text}, {\"status_pedido\", type text}}, \"en-US\")",
                 "in",
                 "    Tipos"
               ]
@@ -159,7 +178,7 @@
               "type": "m",
               "expression": [
                 "let",
-                "    Fonte = Odbc.Query(\"dsn=\" & DsnHermes, \"SELECT id_produto, categoria FROM pbi_produtos\"),",
+                "    Fonte = Odbc.Query(pConexaoODBC, \"SELECT id_produto, categoria FROM pbi_produtos\"),",
                 "    Tipos = Table.TransformColumnTypes(Fonte, {{\"id_produto\", type text}, {\"categoria\", type text}}, \"en-US\")",
                 "in",
                 "    Tipos"
@@ -172,11 +191,11 @@
         "name": "Calendario",
         "columns": [
           {
-            "name": "data_aprovacao",
+            "name": "data_compra",
             "dataType": "dateTime",
-            "sourceColumn": "data_aprovacao",
+            "sourceColumn": "data_compra",
             "summarizeBy": "none",
-            "formatString": "Short Date"
+            "formatString": "dd/MM/yyyy"
           },
           {
             "name": "ano",
@@ -199,8 +218,74 @@
               "type": "m",
               "expression": [
                 "let",
-                "    Fonte = Odbc.Query(\"dsn=\" & DsnHermes, \"SELECT data_aprovacao, ano, ano_mes FROM pbi_calendario\"),",
-                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"data_aprovacao\", type date}, {\"ano\", Int64.Type}, {\"ano_mes\", type text}}, \"en-US\")",
+                "    Fonte = Odbc.Query(pConexaoODBC, \"SELECT data_compra, ano, ano_mes FROM pbi_calendario\"),",
+                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"data_compra\", type date}, {\"ano\", Int64.Type}, {\"ano_mes\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pagamentos",
+        "columns": [
+          {
+            "name": "id_pedido",
+            "dataType": "string",
+            "sourceColumn": "id_pedido",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "id_pagamento",
+            "dataType": "int64",
+            "sourceColumn": "id_pagamento",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "forma_pagamento",
+            "dataType": "string",
+            "sourceColumn": "forma_pagamento",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "valor_pago_centavos",
+            "dataType": "int64",
+            "sourceColumn": "valor_pago_centavos",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "measures": [
+          {
+            "name": "Pedidos com pagamento",
+            "expression": "DISTINCTCOUNT(Pagamentos[id_pedido])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Registros de pagamento",
+            "expression": "COUNTROWS(Pagamentos)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Valor pago",
+            "expression": "DIVIDE(SUM(Pagamentos[valor_pago_centavos]), 100)",
+            "formatString": "\"R$\" #,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Pagamentos",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fonte = Odbc.Query(pConexaoODBC, \"SELECT id_pedido, id_pagamento, forma_pagamento, valor_pago_centavos FROM pbi_pagamentos\"),",
+                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"id_pedido\", type text}, {\"id_pagamento\", Int64.Type}, {\"forma_pagamento\", type text}, {\"valor_pago_centavos\", Int64.Type}}, \"en-US\")",
                 "in",
                 "    Tipos"
               ]
@@ -211,9 +296,9 @@
     ],
     "expressions": [
       {
-        "name": "DsnHermes",
+        "name": "pConexaoODBC",
         "kind": "m",
-        "expression": "\"HermesSQLite\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+        "expression": "\"dsn=HermesSQLite\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
       }
     ],
     "relationships": [
@@ -234,9 +319,16 @@
       {
         "name": "PedidoData",
         "fromTable": "Pedidos",
-        "fromColumn": "data_aprovacao",
+        "fromColumn": "data_compra",
         "toTable": "Calendario",
-        "toColumn": "data_aprovacao"
+        "toColumn": "data_compra"
+      },
+      {
+        "name": "PagamentoPedido",
+        "fromTable": "Pagamentos",
+        "fromColumn": "id_pedido",
+        "toTable": "Pedidos",
+        "toColumn": "id_pedido"
       }
     ]
   }

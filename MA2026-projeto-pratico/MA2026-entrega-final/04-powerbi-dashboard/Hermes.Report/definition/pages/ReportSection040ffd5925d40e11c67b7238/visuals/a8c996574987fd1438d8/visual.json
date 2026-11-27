@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Pedidos"
+                      "Entity": "Pagamentos"
                     }
                   },
-                  "Property": "pagamento"
+                  "Property": "forma_pagamento"
                 }
               },
-              "queryRef": "Pedidos.pagamento",
-              "nativeQueryRef": "pagamento",
+              "queryRef": "Pagamentos.forma_pagamento",
+              "nativeQueryRef": "forma_pagamento",
               "active": true
             }
           ]
@@ -39,14 +39,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Vendas"
+                      "Entity": "Pagamentos"
                     }
                   },
-                  "Property": "Pedidos com vendas"
+                  "Property": "Pedidos com pagamento"
                 }
               },
-              "queryRef": "Vendas.Pedidos com vendas",
-              "nativeQueryRef": "Pedidos com vendas"
+              "queryRef": "Pagamentos.Pedidos com pagamento",
+              "nativeQueryRef": "Pedidos com pagamento"
             }
           ]
         }
@@ -58,10 +58,10 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Vendas"
+                    "Entity": "Pagamentos"
                   }
                 },
-                "Property": "Pedidos com vendas"
+                "Property": "Pedidos com pagamento"
               }
             },
             "direction": "Descending"

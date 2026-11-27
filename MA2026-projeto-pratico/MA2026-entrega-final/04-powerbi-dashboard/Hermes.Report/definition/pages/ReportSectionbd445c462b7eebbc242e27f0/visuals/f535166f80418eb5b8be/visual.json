@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "f535166f80418eb5b8be",
   "position": {
-    "x": 946,
+    "x": 769,
     "y": 96,
     "z": 100,
     "height": 80,
-    "width": 292,
-    "tabOrder": 10546
+    "width": 234,
+    "tabOrder": 10369
   },
   "visual": {
     "visualType": "slicer",
@@ -62,7 +62,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Ano-mês de aprovação'"
+                  "Value": "'Ano-mês da compra'"
                 }
               }
             }

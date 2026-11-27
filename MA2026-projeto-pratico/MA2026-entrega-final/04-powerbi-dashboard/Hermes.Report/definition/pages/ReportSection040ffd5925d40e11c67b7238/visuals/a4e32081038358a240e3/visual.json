@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Meio único registrado por pedido na consulta atual. Valores exibidos são vendas associadas, pois a planilha não traz valores pagos.",
+                    "value": "O valor pago vem dos registros de pagamento. Um pedido pode aparecer em mais de um meio.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "13px",

@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Base consolidada da entrega parcial · 10.226 linhas de item a menos que a origem Olist.",
+                    "value": "Preço dos produtos de todos os pedidos com itens. Use o status para delimitar o recorte.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "13px",

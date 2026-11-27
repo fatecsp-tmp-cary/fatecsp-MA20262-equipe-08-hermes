@@ -84,7 +84,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Valor das vendas por mês de aprovação'"
+                  "Value": "'Valor das vendas por mês da compra'"
                 }
               }
             }
