@@ -1,6 +1,6 @@
-# Etapa III · Power Pivot
+# Hermes · Varejo | Etapa III · Power Pivot
 
-Abra [Hermes_03_PowerPivot.xlsx](Hermes_03_PowerPivot.xlsx). As consultas leem as tabelas salvas de [Hermes_02_PowerQuery.xlsx](../02-powerquery/Hermes_02_PowerQuery.xlsx). Em outro computador, ajuste `pArquivoEtapa2` no Editor do Power Query e atualize a pasta de trabalho. [Modelo.m](Modelo.m) reúne o código M, com expressões individuais em [scripts_m/](scripts_m/).
+Abra [Hermes_03_PowerPivot.xlsx](Hermes_03_PowerPivot.xlsx). As consultas leem as tabelas salvas de [Hermes_02_PowerQuery.xlsx](../02-powerquery/Hermes_02_PowerQuery.xlsx). Em outro computador, ajuste `pArquivoEtapa2` no Editor do Power Query e atualize a pasta de trabalho. As expressões individuais do Power Query estão em [scripts_m/](scripts_m/).
 
 | Lado 1 | Lado N | Coluna |
 | --- | --- | --- |
@@ -23,6 +23,6 @@ Abra [Hermes_03_PowerPivot.xlsx](Hermes_03_PowerPivot.xlsx). As consultas leem a
 
 O ticket médio geral é R$ 137,75. A aba **Validacao** executa os quatro recortes no modelo de dados com fórmulas de cubo. Os resultados nativos coincidiram com o SQLite e estão em [Validacao.csv](evidencias/Validacao.csv). Veja o [diagrama e grãos](docs/modelo_relacional.md).
 
-[Guia individual da Etapa III, pp. 13–32 e 35–36](../04-documentacao/guias/FatecSP_MA_Guia_Etapa3_PowerPivot_CafeData_v0.pdf#page=13)
+Referência externa: Guia Prático da Etapa III, pp. 13–36.
 
 A aba **Conferencia** contém uma tabela dinâmica sem filtros com 11 medidas explícitas. Os três controles de integridade retornaram zero no Excel. O calendário contínuo tem 774 datas e se relaciona com os pedidos pela data da compra. A marcação formal como tabela de datas ainda está pendente.

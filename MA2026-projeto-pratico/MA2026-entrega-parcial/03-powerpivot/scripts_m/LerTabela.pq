@@ -1,3 +1,4 @@
+// LerTabela
 (nome as text, tipos as list) as table =>
     let
         Dados = Etapa2{[Item=nome, Kind="Table"]}[Data],

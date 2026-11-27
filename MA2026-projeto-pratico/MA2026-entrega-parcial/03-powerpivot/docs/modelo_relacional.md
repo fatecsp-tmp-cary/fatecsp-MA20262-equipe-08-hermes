@@ -21,3 +21,5 @@ erDiagram
 | D_pagamentos | Pedido e sequência do pagamento | 103.886 |
 
 Data, UF e status filtram as duas tabelas de transações. Categoria filtra os itens. O ticket é o valor dos produtos dividido pela contagem distinta de pedidos com itens no recorte. As [medidas explícitas](../dax/medidas_preliminares.dax) incluem três verificações de integridade.
+
+![Relações e cardinalidades](diagrama_modelo.png)

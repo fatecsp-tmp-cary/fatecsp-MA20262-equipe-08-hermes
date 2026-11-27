@@ -1,3 +1,4 @@
+// Calendario
 let
         Compras = List.Buffer(D_pedidos[data_compra]),
         Inicio = List.Min(Compras),
