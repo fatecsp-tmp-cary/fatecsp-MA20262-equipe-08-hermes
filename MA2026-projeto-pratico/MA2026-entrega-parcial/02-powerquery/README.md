@@ -13,6 +13,6 @@ Abra [Versao1_PowerQuery.xlsx](Versao1_PowerQuery.xlsx). Em **Configuracao**, B2
 | D_categorias | Produto | 32.951 |
 | Rejeitados | Ocorrência na origem | 0 |
 
-Os itens somam R$ 13.591.643,70 em produtos e R$ 2.251.909,54 em frete. Os pagamentos somam R$ 16.008.872,12 no recorte completo da tabela de pagamentos. As tabelas salvas foram materializadas a partir dos cinco XLSX e conferidas em SQLite. A execução nativa do M deve ser conferida no Excel Desktop.
+Os itens somam R$ 13.591.643,70 em produtos e R$ 2.251.909,54 em frete. Os pagamentos somam R$ 16.008.872,12 no recorte completo da tabela de pagamentos. As tabelas salvas foram materializadas a partir dos cinco XLSX e conferidas em SQLite. O Excel Desktop abriu a planilha corrigida sem reparo. A execução nativa do M em **Atualizar Tudo** ainda precisa ser conferida.
 
 Referência de entrega e validação: Guia II, pp. 4–6 e 31–36.
