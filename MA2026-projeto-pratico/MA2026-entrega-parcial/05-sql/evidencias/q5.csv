@@ -1,0 +1,8 @@
+status_pedido,pedidos,itens,valor
+delivered,96478,110197,13221498.11
+shipped,1106,1185,150727.44
+canceled,461,542,95235.27
+invoiced,312,359,61526.37
+processing,301,357,60439.22
+unavailable,6,7,2007.69
+approved,2,3,209.6

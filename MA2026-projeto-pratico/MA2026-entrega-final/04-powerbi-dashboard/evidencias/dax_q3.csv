@@ -1,0 +1,1395 @@
+uf,categoria,itens,pedidos,valor
+AC,Sem categoria,2,2,66.9
+AC,artigos de natal,1,1,69.9
+AC,automotivo,4,4,540.98
+AC,bebes,3,3,697.84
+AC,beleza saude,7,6,1386.58
+AC,brinquedos,3,3,234.79
+AC,cama mesa banho,4,3,567.7
+AC,consoles games,1,1,276.14
+AC,cool stuff,1,1,99.99
+AC,eletronicos,4,4,487.55
+AC,eletroportateis,1,1,54
+AC,esporte lazer,9,9,1677.46
+AC,fashion bolsas e acessorios,1,1,89.9
+AC,fashion calcados,2,2,295.6
+AC,ferramentas jardim,2,2,629
+AC,informatica acessorios,9,7,1290.48
+AC,instrumentos musicais,1,1,36.9
+AC,livros interesse geral,2,2,633.8
+AC,malas acessorios,2,2,348.9
+AC,market place,1,1,62.8
+AC,moveis decoracao,12,7,1316.44
+AC,moveis sala,1,1,79.9
+AC,papelaria,2,2,528.9
+AC,pcs,1,1,1200
+AC,perfumaria,3,3,303.88
+AC,relogios presentes,4,4,1389.6
+AC,telefonia,5,5,1103.96
+AC,utilidades domesticas,4,3,513.06
+AL,Sem categoria,4,4,574.98
+AL,agro industria e comercio,1,1,1476.3
+AL,alimentos,1,1,189.9
+AL,alimentos bebidas,1,1,44.06
+AL,audio,5,5,550.09
+AL,automotivo,22,21,4578.54
+AL,bebes,7,7,728.77
+AL,bebidas,1,1,15.49
+AL,beleza saude,63,63,12780.26
+AL,brinquedos,12,12,1053.07
+AL,cama mesa banho,20,19,2023.04
+AL,casa conforto,1,1,89.9
+AL,casa construcao,3,3,630.75
+AL,climatizacao,1,1,540
+AL,consoles games,7,7,2683.08
+AL,construcao ferramentas construcao,2,2,1195
+AL,cool stuff,16,16,2500.94
+AL,dvds blu ray,1,1,24.9
+AL,eletrodomesticos,3,3,206.55
+AL,eletrodomesticos 2,2,2,2345
+AL,eletronicos,14,13,344.56
+AL,esporte lazer,33,32,3747.68
+AL,fashion bolsas e acessorios,4,4,228.7
+AL,fashion calcados,3,3,346.42
+AL,ferramentas jardim,14,13,1648.08
+AL,industria comercio e negocios,1,1,199
+AL,informatica acessorios,41,34,7714.36
+AL,instrumentos musicais,1,1,367
+AL,livros interesse geral,2,1,61
+AL,malas acessorios,6,5,999.36
+AL,market place,3,2,219.9
+AL,moveis cozinha area de servico jantar e jardim,2,1,144
+AL,moveis decoracao,34,25,3713.29
+AL,moveis escritorio,7,3,1009.84
+AL,moveis sala,3,3,729.79
+AL,papelaria,8,8,655.01
+AL,pcs,2,2,2049.99
+AL,perfumaria,12,12,1766.66
+AL,pet shop,3,3,2195.9
+AL,relogios presentes,36,35,11683.27
+AL,telefonia,28,26,4508.15
+AL,telefonia fixa,4,4,731.87
+AL,utilidades domesticas,10,9,1020.36
+AM,Sem categoria,2,1,541.8
+AM,alimentos,1,1,149.9
+AM,artes,1,1,58.35
+AM,audio,1,1,89.9
+AM,automotivo,6,4,723.9
+AM,bebes,5,5,657.69
+AM,bebidas,1,1,47.49
+AM,beleza saude,20,15,2776.03
+AM,brinquedos,7,6,721.56
+AM,cama mesa banho,8,7,681.2
+AM,casa construcao,4,4,753.4
+AM,climatizacao,1,1,89
+AM,consoles games,2,2,423.3
+AM,construcao ferramentas jardim,2,2,132.8
+AM,cool stuff,4,4,638.88
+AM,eletrodomesticos,2,2,190.8
+AM,eletrodomesticos 2,1,1,540
+AM,eletronicos,4,4,58.95
+AM,esporte lazer,12,12,1362.6
+AM,fashion bolsas e acessorios,1,1,699.99
+AM,ferramentas jardim,5,5,1980.88
+AM,informatica acessorios,17,11,1960.74
+AM,instrumentos musicais,1,1,439
+AM,livros interesse geral,1,1,87
+AM,malas acessorios,3,2,390.8
+AM,market place,1,1,180
+AM,moveis decoracao,4,4,215.28
+AM,moveis escritorio,2,2,184.8
+AM,musica,1,1,16.1
+AM,papelaria,6,6,698.99
+AM,pcs,1,1,1340
+AM,perfumaria,2,2,94.89
+AM,pet shop,4,4,374.79
+AM,relogios presentes,11,11,1811.35
+AM,tablets impressao imagem,1,1,50
+AM,telefonia,15,14,766
+AM,telefonia fixa,1,1,19.99
+AM,utilidades domesticas,4,4,408.69
+AP,agro industria e comercio,1,1,589.99
+AP,artes,2,2,145.89
+AP,automotivo,3,3,1216.39
+AP,beleza saude,10,10,1380.58
+AP,brinquedos,3,3,297.84
+AP,cama mesa banho,6,3,669.5
+AP,consoles games,1,1,85.95
+AP,cool stuff,2,2,314
+AP,eletronicos,4,3,607.55
+AP,esporte lazer,7,6,812.69
+AP,ferramentas jardim,2,2,239.99
+AP,informatica acessorios,9,7,2149.52
+AP,instrumentos musicais,2,2,293.9
+AP,moveis decoracao,3,2,270.8
+AP,papelaria,2,2,234.9
+AP,pcs,1,1,1437
+AP,pet shop,2,1,59.8
+AP,relogios presentes,8,7,1639.8
+AP,telefonia,4,4,304.78
+AP,telefonia fixa,6,2,232.94
+AP,utilidades domesticas,4,4,490.49
+BA,Sem categoria,60,46,6306.93
+BA,agro industria e comercio,5,3,2257
+BA,alimentos,18,15,991.41
+BA,alimentos bebidas,8,6,550.42
+BA,artes,10,10,898.95
+BA,artigos de natal,10,8,703.21
+BA,audio,14,14,1430.69
+BA,automotivo,158,148,29762.5
+BA,bebes,97,95,15377.33
+BA,bebidas,11,6,491.23
+BA,beleza saude,350,329,51367.91
+BA,brinquedos,117,116,14707.03
+BA,cama mesa banho,263,223,25794.99
+BA,casa conforto,11,10,1170.4
+BA,casa conforto 2,1,1,12.9
+BA,casa construcao,14,11,2654.23
+BA,cine foto,3,3,314.85
+BA,climatizacao,6,6,832.86
+BA,consoles games,36,33,4247.14
+BA,construcao ferramentas construcao,36,26,4594.7
+BA,construcao ferramentas ferramentas,5,4,589.7
+BA,construcao ferramentas iluminacao,6,6,744.06
+BA,construcao ferramentas jardim,8,7,1569.39
+BA,construcao ferramentas seguranca,7,7,2384.93
+BA,cool stuff,146,139,23780.04
+BA,eletrodomesticos,39,38,2737.29
+BA,eletrodomesticos 2,6,6,2053.78
+BA,eletronicos,108,98,6252.13
+BA,eletroportateis,18,18,3871.96
+BA,esporte lazer,293,257,38644.61
+BA,fashion bolsas e acessorios,77,70,6795.79
+BA,fashion calcados,7,7,851.5
+BA,fashion esporte,2,2,124.89
+BA,fashion roupa feminina,1,1,64.9
+BA,fashion roupa infanto juvenil,1,1,89.99
+BA,fashion roupa masculina,9,7,960.8
+BA,fashion underwear e moda praia,6,6,638.7
+BA,ferramentas jardim,178,145,24228.51
+BA,fraldas higiene,1,1,38
+BA,industria comercio e negocios,5,4,465
+BA,informatica acessorios,259,222,33589.91
+BA,instrumentos musicais,39,33,10033.3
+BA,livros importados,1,1,77
+BA,livros interesse geral,15,15,1017.7
+BA,livros tecnicos,10,10,720.52
+BA,malas acessorios,32,32,3435.83
+BA,market place,4,4,2135.69
+BA,moveis cozinha area de servico jantar e jardim,3,3,201.9
+BA,moveis decoracao,252,202,23425.96
+BA,moveis escritorio,92,61,14225.83
+BA,moveis quarto,4,4,667
+BA,moveis sala,20,17,2494.43
+BA,papelaria,77,76,7355.95
+BA,pcs,25,19,21043.99
+BA,perfumaria,81,80,9723.01
+BA,pet shop,62,54,5823.67
+BA,portateis casa forno e cafe,3,3,1574.9
+BA,portateis cozinha e preparadores de alimentos,1,1,21.52
+BA,relogios presentes,233,222,48885.59
+BA,sinalizacao e seguranca,6,6,725.84
+BA,tablets impressao imagem,6,5,505.8
+BA,telefonia,250,229,21144.41
+BA,telefonia fixa,12,8,4131.82
+BA,utilidades domesticas,161,143,17035.77
+CE,Sem categoria,18,16,3546.67
+CE,agro industria e comercio,6,2,452.9
+CE,alimentos,5,5,348.69
+CE,alimentos bebidas,4,3,291.86
+CE,artigos de natal,2,2,159.8
+CE,audio,5,5,902.89
+CE,automotivo,59,54,11985.5
+CE,bebes,31,30,4548.24
+CE,bebidas,3,2,150.47
+CE,beleza saude,167,156,32419.18
+CE,brinquedos,66,63,7869.8
+CE,cama mesa banho,83,68,7020.79
+CE,casa conforto,4,4,346.6
+CE,casa construcao,10,7,1581.65
+CE,climatizacao,2,2,446.16
+CE,consoles games,16,16,3664.05
+CE,construcao ferramentas construcao,10,9,1793.06
+CE,construcao ferramentas ferramentas,1,1,93
+CE,construcao ferramentas iluminacao,1,1,219.9
+CE,construcao ferramentas jardim,8,7,1988
+CE,construcao ferramentas seguranca,5,5,882.63
+CE,cool stuff,51,48,12235.4
+CE,eletrodomesticos,7,7,1680.9
+CE,eletrodomesticos 2,3,3,2653.9
+CE,eletronicos,46,41,3768.9
+CE,eletroportateis,8,8,5043.29
+CE,esporte lazer,93,89,10551.62
+CE,fashion bolsas e acessorios,30,28,2667.73
+CE,fashion calcados,3,2,249.7
+CE,fashion roupa masculina,1,1,29.99
+CE,ferramentas jardim,56,46,6135.84
+CE,fraldas higiene,1,1,60
+CE,industria comercio e negocios,2,2,248
+CE,informatica acessorios,93,85,12504.75
+CE,instrumentos musicais,7,7,3261.67
+CE,livros interesse geral,7,7,1353.05
+CE,livros tecnicos,4,4,270.95
+CE,malas acessorios,24,21,3416.5
+CE,market place,4,4,558.35
+CE,moveis cozinha area de servico jantar e jardim,1,1,140
+CE,moveis decoracao,87,68,9216.04
+CE,moveis escritorio,28,22,4716.76
+CE,moveis sala,2,2,602.98
+CE,musica,1,1,149.9
+CE,papelaria,38,31,3173.43
+CE,pcs,6,6,7096.79
+CE,perfumaria,57,54,8747.73
+CE,pet shop,13,13,1141.04
+CE,relogios presentes,136,129,29285.24
+CE,tablets impressao imagem,1,1,29.99
+CE,telefonia,99,95,7539.33
+CE,telefonia fixa,4,3,369.79
+CE,utilidades domesticas,59,47,7643.31
+DF,Sem categoria,33,32,2701.81
+DF,alimentos,9,7,511.08
+DF,alimentos bebidas,4,4,310.79
+DF,artes,6,6,565.79
+DF,artes e artesanato,1,1,129.49
+DF,artigos de festas,1,1,231.2
+DF,artigos de natal,8,5,311.2
+DF,audio,16,16,2048.23
+DF,automotivo,110,104,17389.04
+DF,bebes,69,66,8621.37
+DF,bebidas,5,5,292.37
+DF,beleza saude,246,223,29862.82
+DF,brinquedos,97,91,11791.85
+DF,cama mesa banho,209,173,16390.51
+DF,casa conforto,7,6,521.5
+DF,casa construcao,7,7,793.64
+DF,cine foto,1,1,99.95
+DF,climatizacao,3,3,468
+DF,consoles games,28,28,2113.37
+DF,construcao ferramentas construcao,11,10,1085.94
+DF,construcao ferramentas iluminacao,4,4,788
+DF,construcao ferramentas jardim,5,5,410.7
+DF,construcao ferramentas seguranca,3,3,520.18
+DF,cool stuff,80,79,12413.29
+DF,dvds blu ray,3,3,120.79
+DF,eletrodomesticos,15,15,1802.43
+DF,eletrodomesticos 2,5,5,2733.9
+DF,eletronicos,51,50,2458.04
+DF,eletroportateis,23,23,11437.13
+DF,esporte lazer,224,194,22846.17
+DF,fashion bolsas e acessorios,46,41,3730.08
+DF,fashion calcados,7,7,944.59
+DF,fashion esporte,1,1,24.99
+DF,fashion roupa feminina,1,1,129.9
+DF,fashion underwear e moda praia,2,2,146.15
+DF,ferramentas jardim,60,45,9247.14
+DF,industria comercio e negocios,6,5,1272
+DF,informatica acessorios,163,136,25029.33
+DF,instrumentos musicais,10,10,2532.6
+DF,livros interesse geral,18,17,1245.89
+DF,livros tecnicos,5,4,672.8
+DF,malas acessorios,24,23,2776.85
+DF,market place,4,4,326.71
+DF,moveis colchao e estofado,1,1,249
+DF,moveis cozinha area de servico jantar e jardim,5,5,1323.8
+DF,moveis decoracao,152,109,12080.71
+DF,moveis escritorio,19,19,2997.74
+DF,moveis quarto,1,1,510
+DF,moveis sala,7,7,1405.66
+DF,musica,1,1,50.35
+DF,papelaria,48,45,4853.09
+DF,pcs,7,6,10786.99
+DF,perfumaria,88,82,9948.04
+DF,pet shop,40,35,5037.71
+DF,portateis casa forno e cafe,1,1,750
+DF,relogios presentes,148,143,32730.37
+DF,seguros e servicos,1,1,100
+DF,sinalizacao e seguranca,4,4,626.03
+DF,telefonia,94,85,6243.51
+DF,telefonia fixa,3,3,72.98
+DF,utilidades domesticas,155,123,12988.35
+ES,Sem categoria,18,18,1614.27
+ES,agro industria e comercio,2,2,442.3
+ES,alimentos,14,14,963.69
+ES,alimentos bebidas,7,6,311
+ES,artes,1,1,49.9
+ES,artigos de festas,2,2,62.5
+ES,artigos de natal,2,2,126.22
+ES,audio,14,13,1197.78
+ES,automotivo,87,82,12145.66
+ES,bebes,62,62,8370.65
+ES,bebidas,5,5,546.42
+ES,beleza saude,165,153,20214.49
+ES,brinquedos,97,93,10571.56
+ES,cama mesa banho,225,199,22678.65
+ES,casa conforto,12,11,1538.18
+ES,casa conforto 2,1,1,12.9
+ES,casa construcao,15,14,2148.7
+ES,cine foto,1,1,94.9
+ES,climatizacao,6,6,898.8
+ES,consoles games,23,22,3525.02
+ES,construcao ferramentas construcao,12,10,2696.38
+ES,construcao ferramentas ferramentas,4,4,513.99
+ES,construcao ferramentas iluminacao,9,5,1012.3
+ES,construcao ferramentas jardim,5,3,489.8
+ES,cool stuff,66,63,10909.83
+ES,eletrodomesticos,15,15,1120.96
+ES,eletrodomesticos 2,3,3,1149.99
+ES,eletronicos,79,73,3716.14
+ES,eletroportateis,3,3,668.75
+ES,esporte lazer,174,157,20113.19
+ES,fashion bolsas e acessorios,50,45,3569.94
+ES,fashion calcados,5,5,780.3
+ES,fashion roupa feminina,1,1,115
+ES,fashion roupa masculina,3,3,445.8
+ES,fashion underwear e moda praia,1,1,110
+ES,ferramentas jardim,104,85,10732.53
+ES,flores,2,2,77.89
+ES,industria comercio e negocios,2,2,136
+ES,informatica acessorios,152,139,14840.67
+ES,instrumentos musicais,21,19,5247.38
+ES,livros interesse geral,11,8,1594.85
+ES,livros tecnicos,14,14,1138.6
+ES,malas acessorios,16,15,2553.48
+ES,market place,7,7,828.78
+ES,moveis cozinha area de servico jantar e jardim,1,1,48
+ES,moveis decoracao,145,114,12912.72
+ES,moveis escritorio,30,24,5172.8
+ES,moveis quarto,1,1,99.9
+ES,moveis sala,14,11,1441.32
+ES,papelaria,50,47,5503.36
+ES,pcs,3,3,8058
+ES,perfumaria,68,60,6577.55
+ES,pet shop,26,21,2171.08
+ES,relogios presentes,152,145,29461
+ES,sinalizacao e seguranca,6,4,859.9
+ES,tablets impressao imagem,4,4,1026.79
+ES,telefonia,115,104,9323.35
+ES,telefonia fixa,9,6,8213.78
+ES,utilidades domesticas,114,103,12091.62
+GO,Sem categoria,53,51,8659.88
+GO,agro industria e comercio,7,6,2298.39
+GO,alimentos,7,6,398.46
+GO,artes,4,4,409.57
+GO,artigos de festas,2,1,43.8
+GO,artigos de natal,3,3,361.7
+GO,audio,7,7,1974.88
+GO,automotivo,99,75,11360.75
+GO,bebes,54,54,9631.87
+GO,bebidas,7,4,385.57
+GO,beleza saude,229,208,28312.3
+GO,brinquedos,83,76,7913.87
+GO,cama mesa banho,235,192,22645.31
+GO,casa conforto,8,8,1110.5
+GO,casa conforto 2,5,4,64.5
+GO,casa construcao,13,12,2668.35
+GO,cine foto,1,1,119
+GO,climatizacao,7,6,940.89
+GO,consoles games,22,21,2386.84
+GO,construcao ferramentas construcao,11,8,1233.16
+GO,construcao ferramentas ferramentas,7,5,2529.5
+GO,construcao ferramentas iluminacao,5,5,985
+GO,construcao ferramentas jardim,5,5,330.7
+GO,construcao ferramentas seguranca,7,6,622.4
+GO,cool stuff,99,86,22528.09
+GO,dvds blu ray,1,1,19.9
+GO,eletrodomesticos,14,14,714.28
+GO,eletrodomesticos 2,3,3,1537.9
+GO,eletronicos,33,32,854.75
+GO,eletroportateis,11,10,2679.88
+GO,esporte lazer,167,151,19547.25
+GO,fashion bolsas e acessorios,45,45,3160.69
+GO,fashion calcados,7,6,1022.3
+GO,fashion roupa feminina,2,2,204.8
+GO,fashion roupa masculina,3,3,308.6
+GO,fashion underwear e moda praia,5,5,457.7
+GO,ferramentas jardim,118,76,15153.47
+GO,flores,1,1,24.99
+GO,industria comercio e negocios,7,6,1428.14
+GO,informatica acessorios,124,111,13856.23
+GO,instrumentos musicais,9,9,1472.84
+GO,la cuisine,1,1,137
+GO,livros interesse geral,15,13,2062.59
+GO,livros tecnicos,3,2,196.65
+GO,malas acessorios,12,12,1632.77
+GO,market place,13,7,387.05
+GO,moveis colchao e estofado,1,1,85
+GO,moveis cozinha area de servico jantar e jardim,4,2,305.76
+GO,moveis decoracao,128,104,12554.88
+GO,moveis escritorio,22,21,3161.93
+GO,moveis quarto,1,1,159
+GO,moveis sala,10,10,1381.57
+GO,musica,1,1,1165.97
+GO,papelaria,50,43,4579.82
+GO,pcs,5,2,3559.97
+GO,perfumaria,93,85,10291.58
+GO,pet shop,28,25,4692.63
+GO,portateis cozinha e preparadores de alimentos,1,1,34.9
+GO,relogios presentes,147,143,33257.72
+GO,sinalizacao e seguranca,6,5,1071.34
+GO,tablets impressao imagem,1,1,99
+GO,telefonia,123,115,6169.94
+GO,telefonia fixa,6,5,409.78
+GO,utilidades domesticas,132,101,14836.1
+MA,Sem categoria,11,11,1600.92
+MA,agro industria e comercio,1,1,559.99
+MA,alimentos bebidas,2,2,103.99
+MA,artigos de natal,1,1,116.9
+MA,audio,3,3,733.88
+MA,automotivo,39,38,5291.16
+MA,bebes,27,27,5275.28
+MA,beleza saude,89,83,12747.18
+MA,brinquedos,23,21,3284.03
+MA,cama mesa banho,36,32,3964.63
+MA,casa conforto,2,2,685.9
+MA,casa construcao,5,4,713.76
+MA,cds dvds musicais,1,1,65
+MA,cine foto,1,1,49.8
+MA,climatizacao,1,1,199
+MA,consoles games,6,6,1331.53
+MA,construcao ferramentas construcao,1,1,49.99
+MA,construcao ferramentas iluminacao,1,1,250
+MA,cool stuff,35,35,7560.38
+MA,eletrodomesticos,3,3,1297.8
+MA,eletronicos,13,13,382.89
+MA,eletroportateis,2,2,262.9
+MA,esporte lazer,66,59,8568.87
+MA,fashion bolsas e acessorios,26,22,2004.74
+MA,fashion calcados,1,1,27.9
+MA,fashion esporte,1,1,205.9
+MA,fashion roupa masculina,1,1,59.9
+MA,ferramentas jardim,24,19,2175.47
+MA,industria comercio e negocios,1,1,125
+MA,informatica acessorios,73,65,12581.43
+MA,instrumentos musicais,10,9,3477.05
+MA,livros importados,1,1,749
+MA,livros interesse geral,3,3,299
+MA,livros tecnicos,3,3,105.79
+MA,malas acessorios,9,8,1202.43
+MA,market place,9,4,672.28
+MA,moveis decoracao,48,40,4570.36
+MA,moveis escritorio,23,14,3715.64
+MA,moveis sala,4,2,1519.9
+MA,papelaria,20,16,1455.89
+MA,pcs,5,5,6786.98
+MA,perfumaria,31,30,4436.58
+MA,pet shop,10,9,846.44
+MA,relogios presentes,61,58,9904.99
+MA,tablets impressao imagem,1,1,152.99
+MA,telefonia,65,60,5002.02
+MA,telefonia fixa,1,1,90
+MA,utilidades domesticas,24,22,2384.76
+MG,Sem categoria,181,172,18234.35
+MG,agro industria e comercio,21,14,12126.49
+MG,alimentos,38,35,2115.59
+MG,alimentos bebidas,26,20,1913.9
+MG,artes,18,18,1366.54
+MG,artes e artesanato,6,6,488.78
+MG,artigos de festas,5,4,1103
+MG,artigos de natal,19,18,1271.33
+MG,audio,35,33,5627.09
+MG,automotivo,513,471,72851.08
+MG,bebes,372,345,47889.38
+MG,bebidas,26,20,1940.6
+MG,beleza saude,1086,1011,157558.3
+MG,brinquedos,494,458,58888.2
+MG,cama mesa banho,1331,1129,129643.98
+MG,casa conforto,57,53,8097.59
+MG,casa conforto 2,3,3,38.7
+MG,casa construcao,63,58,8383.4
+MG,cine foto,6,6,494.89
+MG,climatizacao,20,18,4379.11
+MG,consoles games,133,122,19952.67
+MG,construcao ferramentas construcao,121,99,18040.69
+MG,construcao ferramentas ferramentas,18,17,1720.05
+MG,construcao ferramentas iluminacao,41,36,6267.15
+MG,construcao ferramentas jardim,30,21,2432.03
+MG,construcao ferramentas seguranca,29,25,7546.76
+MG,cool stuff,459,434,72778.48
+MG,dvds blu ray,4,4,268.78
+MG,eletrodomesticos,86,85,5814.42
+MG,eletrodomesticos 2,20,20,6535.78
+MG,eletronicos,296,260,20831.49
+MG,eletroportateis,66,61,17762.09
+MG,esporte lazer,966,867,112719.19
+MG,fashion bolsas e acessorios,265,248,23580.11
+MG,fashion calcados,43,41,3304.28
+MG,fashion esporte,2,2,264.9
+MG,fashion roupa feminina,7,7,475.68
+MG,fashion roupa masculina,20,14,1536.73
+MG,fashion underwear e moda praia,18,13,1070.8
+MG,ferramentas jardim,608,488,60649.22
+MG,flores,5,4,96.29
+MG,fraldas higiene,1,1,43
+MG,industria comercio e negocios,17,14,1675.96
+MG,informatica acessorios,1000,877,111069.74
+MG,instrumentos musicais,80,71,27009.59
+MG,la cuisine,2,2,266
+MG,livros importados,7,6,364.87
+MG,livros interesse geral,54,50,4470.52
+MG,livros tecnicos,29,28,1901.03
+MG,malas acessorios,183,176,22686.65
+MG,market place,33,31,2825.05
+MG,moveis colchao e estofado,3,3,561.49
+MG,moveis cozinha area de servico jantar e jardim,29,27,3886.46
+MG,moveis decoracao,949,727,78999.74
+MG,moveis escritorio,167,134,28150.24
+MG,moveis quarto,7,7,2237.8
+MG,moveis sala,48,43,7817.38
+MG,musica,6,6,683.33
+MG,papelaria,273,243,25107.39
+MG,pc gamer,1,1,129.99
+MG,pcs,19,18,20973
+MG,perfumaria,408,379,48823.98
+MG,pet shop,250,222,31987.34
+MG,portateis casa forno e cafe,10,10,4668.38
+MG,portateis cozinha e preparadores de alimentos,2,2,1133.9
+MG,relogios presentes,637,611,123759.23
+MG,sinalizacao e seguranca,11,10,754.45
+MG,tablets impressao imagem,10,9,851.7
+MG,telefonia,484,460,35091.61
+MG,telefonia fixa,17,17,1244.6
+MG,utilidades domesticas,835,702,78073.72
+MS,Sem categoria,9,9,635.96
+MS,agro industria e comercio,3,3,526.89
+MS,alimentos,4,4,384.26
+MS,alimentos bebidas,1,1,18.6
+MS,artes,1,1,129.99
+MS,artigos de natal,2,1,35.6
+MS,audio,1,1,190.9
+MS,automotivo,26,24,7142.65
+MS,bebes,31,28,4610.22
+MS,bebidas,4,4,199.96
+MS,beleza saude,65,58,11289.57
+MS,brinquedos,36,34,3974.57
+MS,cama mesa banho,64,57,5746.71
+MS,casa conforto,1,1,86.9
+MS,casa construcao,8,7,1408
+MS,consoles games,6,6,468.07
+MS,construcao ferramentas construcao,14,8,1715.01
+MS,construcao ferramentas ferramentas,1,1,6.8
+MS,construcao ferramentas iluminacao,9,5,904.98
+MS,construcao ferramentas jardim,2,2,180.99
+MS,construcao ferramentas seguranca,2,2,2185.89
+MS,cool stuff,26,26,6163.88
+MS,dvds blu ray,3,3,448.8
+MS,eletrodomesticos,6,6,252.45
+MS,eletrodomesticos 2,4,3,769.69
+MS,eletronicos,22,20,1513.02
+MS,eletroportateis,6,5,280.31
+MS,esporte lazer,75,61,9177.09
+MS,fashion bolsas e acessorios,14,14,1030.58
+MS,fashion calcados,4,4,546
+MS,fashion underwear e moda praia,3,3,441.9
+MS,ferramentas jardim,22,20,5095.07
+MS,flores,1,1,31.2
+MS,industria comercio e negocios,1,1,89.9
+MS,informatica acessorios,63,55,9878.79
+MS,instrumentos musicais,7,7,3582.5
+MS,livros interesse geral,2,2,231
+MS,livros tecnicos,4,4,170.85
+MS,malas acessorios,9,9,1365.63
+MS,market place,2,2,118.89
+MS,moveis decoracao,65,45,5819.66
+MS,moveis escritorio,4,4,739.77
+MS,moveis quarto,1,1,179
+MS,moveis sala,3,3,418.8
+MS,papelaria,22,19,1728
+MS,pcs,1,1,599
+MS,perfumaria,25,21,1800.1
+MS,pet shop,25,22,2569.92
+MS,portateis casa forno e cafe,1,1,750
+MS,relogios presentes,37,29,6251.9
+MS,sinalizacao e seguranca,1,1,358
+MS,tablets impressao imagem,2,1,198
+MS,telefonia,28,26,1475.69
+MS,telefonia fixa,1,1,32.99
+MS,utilidades domesticas,39,34,10861.74
+MT,Sem categoria,12,12,1042.4
+MT,agro industria e comercio,2,2,530
+MT,alimentos,7,6,734.4
+MT,artes,1,1,69.99
+MT,artigos de natal,1,1,79.9
+MT,audio,4,4,671.8
+MT,automotivo,56,51,10507.41
+MT,bebes,35,34,6936.53
+MT,bebidas,1,1,19.49
+MT,beleza saude,90,84,15301.79
+MT,brinquedos,44,39,5857.16
+MT,cama mesa banho,70,56,7125.58
+MT,casa conforto,4,3,687.8
+MT,casa construcao,7,6,1085.28
+MT,cine foto,1,1,675.99
+MT,climatizacao,5,3,585.8
+MT,consoles games,9,9,1330.49
+MT,construcao ferramentas construcao,7,7,3215.88
+MT,construcao ferramentas ferramentas,1,1,190
+MT,construcao ferramentas iluminacao,3,3,649.99
+MT,construcao ferramentas seguranca,4,4,1063.59
+MT,cool stuff,46,45,7408.52
+MT,eletrodomesticos,8,8,1022.29
+MT,eletrodomesticos 2,3,3,815.79
+MT,eletronicos,26,22,985.66
+MT,eletroportateis,8,7,3502.9
+MT,esporte lazer,76,70,9433.02
+MT,fashion bolsas e acessorios,14,13,665.37
+MT,fashion calcados,3,3,478.5
+MT,fashion roupa feminina,1,1,34.99
+MT,fashion roupa masculina,1,1,147.5
+MT,fashion underwear e moda praia,1,1,79.9
+MT,ferramentas jardim,53,37,8850.13
+MT,industria comercio e negocios,3,3,281
+MT,informatica acessorios,55,45,8873.15
+MT,instrumentos musicais,6,5,3818.7
+MT,livros interesse geral,2,2,44.5
+MT,livros tecnicos,5,5,301.29
+MT,malas acessorios,8,8,1139.59
+MT,market place,5,5,662.24
+MT,moveis cozinha area de servico jantar e jardim,3,2,660
+MT,moveis decoracao,75,54,6568.94
+MT,moveis escritorio,20,14,3720.77
+MT,moveis quarto,2,1,469.8
+MT,moveis sala,3,3,519.88
+MT,papelaria,28,24,3113.16
+MT,pcs,2,2,2889.99
+MT,perfumaria,30,22,2837.13
+MT,pet shop,16,14,2936.2
+MT,portateis casa forno e cafe,1,1,750
+MT,relogios presentes,61,59,15006.91
+MT,sinalizacao e seguranca,6,1,2919.4
+MT,tablets impressao imagem,2,2,50.8
+MT,telefonia,66,60,3463.74
+MT,utilidades domesticas,52,40,3640.5
+PA,Sem categoria,19,18,9178.96
+PA,agro industria e comercio,2,2,1109.98
+PA,alimentos bebidas,1,1,64.6
+PA,artes,2,2,169.89
+PA,artigos de natal,6,1,701.4
+PA,audio,1,1,568
+PA,automotivo,51,45,7870.47
+PA,bebes,44,42,9882.75
+PA,bebidas,1,1,105
+PA,beleza saude,107,101,23755.83
+PA,brinquedos,29,29,3836.62
+PA,cama mesa banho,38,34,3506.54
+PA,casa construcao,2,2,249.8
+PA,cine foto,3,2,249.7
+PA,consoles games,14,14,2013.73
+PA,construcao ferramentas construcao,2,2,487.89
+PA,construcao ferramentas ferramentas,1,1,27
+PA,construcao ferramentas iluminacao,1,1,29
+PA,construcao ferramentas jardim,1,1,139.9
+PA,cool stuff,49,48,7467
+PA,eletrodomesticos,10,10,650.55
+PA,eletronicos,28,27,2875.88
+PA,eletroportateis,9,8,3366.25
+PA,esporte lazer,85,76,12733.25
+PA,fashion bolsas e acessorios,31,29,2102.54
+PA,fashion calcados,4,4,542.4
+PA,fashion esporte,4,1,159.6
+PA,fashion roupa masculina,2,2,256.89
+PA,fashion underwear e moda praia,3,3,181.7
+PA,ferramentas jardim,37,27,5718.42
+PA,informatica acessorios,90,84,11694.09
+PA,instrumentos musicais,10,9,1733.37
+PA,livros importados,2,1,129.98
+PA,livros interesse geral,5,3,171.69
+PA,livros tecnicos,2,2,148.89
+PA,malas acessorios,7,7,1515.63
+PA,market place,5,5,485.16
+PA,moveis cozinha area de servico jantar e jardim,1,1,48.9
+PA,moveis decoracao,71,54,9121.44
+PA,moveis escritorio,27,21,4115.24
+PA,moveis sala,1,1,179.99
+PA,papelaria,22,22,2496.81
+PA,pcs,4,4,3319
+PA,perfumaria,35,33,4480.28
+PA,pet shop,11,11,1979.88
+PA,portateis cozinha e preparadores de alimentos,1,1,979
+PA,relogios presentes,76,74,22559.82
+PA,sinalizacao e seguranca,3,1,149.7
+PA,tablets impressao imagem,4,4,361.79
+PA,telefonia,77,70,8037.41
+PA,telefonia fixa,1,1,577.99
+PA,utilidades domesticas,38,31,4660.21
+PB,Sem categoria,10,9,2791.34
+PB,agro industria e comercio,2,2,528.99
+PB,alimentos,3,3,208.9
+PB,artes,1,1,110.99
+PB,audio,1,1,79
+PB,automotivo,22,22,4141.27
+PB,bebes,13,13,2002.57
+PB,beleza saude,78,77,16286.98
+PB,brinquedos,16,15,3408.07
+PB,cama mesa banho,32,29,3494.59
+PB,casa conforto,1,1,86.9
+PB,casa construcao,5,5,959.25
+PB,climatizacao,1,1,35.9
+PB,consoles games,7,7,873.38
+PB,construcao ferramentas construcao,1,1,226.9
+PB,construcao ferramentas ferramentas,1,1,309
+PB,construcao ferramentas jardim,1,1,599.9
+PB,construcao ferramentas seguranca,8,3,589.9
+PB,cool stuff,25,22,5458.16
+PB,eletrodomesticos,2,2,2310
+PB,eletronicos,13,13,2573.43
+PB,eletroportateis,4,4,2068.36
+PB,esporte lazer,36,32,4998.52
+PB,fashion bolsas e acessorios,15,12,1151.07
+PB,fashion calcados,2,1,143.64
+PB,fashion roupa feminina,2,1,109.8
+PB,ferramentas jardim,15,14,5590.01
+PB,fraldas higiene,1,1,47
+PB,industria comercio e negocios,3,3,3321.97
+PB,informatica acessorios,54,41,7218.07
+PB,instrumentos musicais,4,4,1007.8
+PB,livros interesse geral,5,3,184.69
+PB,malas acessorios,7,7,1066.49
+PB,market place,3,2,422.8
+PB,moveis cozinha area de servico jantar e jardim,1,1,409
+PB,moveis decoracao,42,31,4441.71
+PB,moveis escritorio,10,7,1191.33
+PB,moveis sala,3,3,472.88
+PB,papelaria,18,16,2130.18
+PB,pcs,4,4,7128
+PB,perfumaria,18,18,2402.07
+PB,pet shop,8,8,786.48
+PB,relogios presentes,43,43,13388.88
+PB,sinalizacao e seguranca,6,1,1050
+PB,telefonia,27,25,3172.42
+PB,telefonia fixa,5,4,1845.79
+PB,utilidades domesticas,23,18,2443.7
+PE,Sem categoria,23,17,4137.63
+PE,agro industria e comercio,5,5,5611.92
+PE,alimentos,8,8,603.55
+PE,alimentos bebidas,5,5,672.01
+PE,artes,1,1,110.99
+PE,artigos de natal,4,4,372.45
+PE,audio,4,4,441.79
+PE,automotivo,86,82,12339.95
+PE,bebes,41,41,4939.41
+PE,beleza saude,240,226,41604.78
+PE,brinquedos,64,57,8949.2
+PE,cama mesa banho,93,82,9443.32
+PE,casa conforto,8,6,970.4
+PE,casa construcao,7,6,1341.65
+PE,cine foto,1,1,49.8
+PE,climatizacao,2,2,276.9
+PE,consoles games,20,20,5651.24
+PE,construcao ferramentas construcao,12,9,2593.77
+PE,construcao ferramentas ferramentas,1,1,190
+PE,construcao ferramentas iluminacao,3,3,384.98
+PE,construcao ferramentas jardim,6,6,995.54
+PE,construcao ferramentas seguranca,4,4,1016.18
+PE,cool stuff,79,73,14245.52
+PE,dvds blu ray,2,2,34.8
+PE,eletrodomesticos,5,5,237.65
+PE,eletrodomesticos 2,2,2,959.99
+PE,eletronicos,41,37,1971.04
+PE,eletroportateis,3,3,781.89
+PE,esporte lazer,149,135,20364.51
+PE,fashion bolsas e acessorios,36,34,2336.93
+PE,fashion calcados,11,11,1221.42
+PE,fashion underwear e moda praia,2,2,201.9
+PE,ferramentas jardim,65,58,7213.53
+PE,flores,2,1,109.8
+PE,industria comercio e negocios,4,4,1528.9
+PE,informatica acessorios,106,100,12982.91
+PE,instrumentos musicais,11,11,6410.5
+PE,livros interesse geral,8,8,643.08
+PE,livros tecnicos,4,4,313.39
+PE,malas acessorios,13,13,1635.26
+PE,market place,4,3,274.96
+PE,moveis cozinha area de servico jantar e jardim,4,4,1051.88
+PE,moveis decoracao,98,73,9593.28
+PE,moveis escritorio,20,19,3519.57
+PE,moveis quarto,1,1,129
+PE,moveis sala,4,4,578.79
+PE,papelaria,48,47,4526.59
+PE,pc gamer,1,1,129.99
+PE,pcs,10,9,9596.97
+PE,perfumaria,50,47,6585.83
+PE,pet shop,23,22,2864.78
+PE,portateis casa forno e cafe,1,1,640.99
+PE,relogios presentes,165,147,31049.78
+PE,sinalizacao e seguranca,2,1,77.8
+PE,tablets impressao imagem,2,2,198
+PE,telefonia,129,122,10608.94
+PE,telefonia fixa,3,3,89.88
+PE,utilidades domesticas,60,55,5380.52
+PI,Sem categoria,7,7,574.17
+PI,agro industria e comercio,3,3,318.98
+PI,alimentos,1,1,149.9
+PI,alimentos bebidas,1,1,215.56
+PI,artes,2,1,221.98
+PI,artigos de festas,1,1,231.2
+PI,audio,4,4,239.7
+PI,automotivo,34,28,10134.68
+PI,bebes,12,11,4293.09
+PI,bebidas,1,1,90
+PI,beleza saude,54,51,10290.19
+PI,brinquedos,28,28,3808.8
+PI,cama mesa banho,34,24,3777.75
+PI,casa conforto,3,3,498.89
+PI,casa construcao,4,4,820.6
+PI,climatizacao,3,3,468.9
+PI,consoles games,9,7,1670.49
+PI,construcao ferramentas construcao,1,1,210
+PI,construcao ferramentas iluminacao,1,1,297
+PI,construcao ferramentas jardim,4,4,300.3
+PI,cool stuff,20,20,3490.87
+PI,dvds blu ray,1,1,25
+PI,eletrodomesticos,4,4,308.5
+PI,eletrodomesticos 2,1,1,599.5
+PI,eletronicos,22,22,1446.84
+PI,esporte lazer,34,31,5675.69
+PI,fashion bolsas e acessorios,5,5,277.8
+PI,fashion calcados,1,1,199.7
+PI,fashion underwear e moda praia,1,1,152
+PI,ferramentas jardim,17,17,3732.85
+PI,industria comercio e negocios,3,3,874.3
+PI,informatica acessorios,36,36,5276.15
+PI,instrumentos musicais,6,5,1381.6
+PI,livros interesse geral,1,1,133.9
+PI,livros tecnicos,2,2,120
+PI,malas acessorios,5,5,630.59
+PI,market place,3,3,192.89
+PI,moveis decoracao,22,15,1515.42
+PI,moveis escritorio,9,9,1382.6
+PI,moveis sala,2,2,219.8
+PI,papelaria,11,10,1208.6
+PI,pcs,3,3,2349.99
+PI,perfumaria,16,16,1985.57
+PI,pet shop,7,7,1396.78
+PI,relogios presentes,41,38,7736.18
+PI,tablets impressao imagem,3,3,297
+PI,telefonia,38,35,2875.69
+PI,telefonia fixa,2,2,310
+PI,utilidades domesticas,19,14,2506.09
+PR,Sem categoria,79,73,8497.23
+PR,agro industria e comercio,12,12,4903.53
+PR,alimentos,29,27,1694.2
+PR,alimentos bebidas,16,13,653.48
+PR,artes,9,9,710.82
+PR,artigos de festas,2,2,317.6
+PR,artigos de natal,6,6,190.16
+PR,audio,18,17,2841.27
+PR,automotivo,234,209,28134.02
+PR,bebes,161,152,21764.45
+PR,bebidas,15,10,1449.32
+PR,beleza saude,425,381,54949.36
+PR,brinquedos,205,201,24200.11
+PR,cama mesa banho,468,402,45598.47
+PR,casa conforto,13,13,1637.1
+PR,casa conforto 2,1,1,12.9
+PR,casa construcao,24,21,2748.11
+PR,cine foto,2,2,293.6
+PR,climatizacao,12,10,3353.81
+PR,consoles games,47,41,6483.52
+PR,construcao ferramentas construcao,51,46,9200.82
+PR,construcao ferramentas ferramentas,8,7,266.98
+PR,construcao ferramentas iluminacao,13,13,2061.88
+PR,construcao ferramentas jardim,6,5,648.59
+PR,construcao ferramentas seguranca,18,13,2184.51
+PR,cool stuff,215,203,37539.12
+PR,dvds blu ray,5,3,104.5
+PR,eletrodomesticos,44,42,5824.3
+PR,eletrodomesticos 2,16,14,7359.82
+PR,eletronicos,183,168,10991.61
+PR,eletroportateis,42,39,11217.34
+PR,esporte lazer,486,428,58630.2
+PR,fashion bolsas e acessorios,118,107,7906.38
+PR,fashion calcados,18,16,1067.02
+PR,fashion esporte,1,1,49.9
+PR,fashion roupa feminina,2,2,89.9
+PR,fashion roupa masculina,12,10,1061.28
+PR,fashion underwear e moda praia,6,6,265.58
+PR,ferramentas jardim,209,174,20681.03
+PR,fraldas higiene,2,2,97
+PR,industria comercio e negocios,12,10,1207.87
+PR,informatica acessorios,389,338,44127.09
+PR,instrumentos musicais,37,34,10233.49
+PR,livros importados,2,2,121.99
+PR,livros interesse geral,37,34,3003.25
+PR,livros tecnicos,15,15,1764.45
+PR,malas acessorios,51,49,6418.05
+PR,market place,15,14,928.94
+PR,moveis cozinha area de servico jantar e jardim,14,12,3439.09
+PR,moveis decoracao,520,397,49484.89
+PR,moveis escritorio,92,55,15717.12
+PR,moveis quarto,9,8,293.28
+PR,moveis sala,17,14,2052.51
+PR,musica,7,7,558.6
+PR,papelaria,128,121,11231.99
+PR,pcs,4,4,6676.98
+PR,perfumaria,153,138,15833.32
+PR,pet shop,91,82,8456.64
+PR,portateis casa forno e cafe,8,8,8590
+PR,relogios presentes,307,274,59967.04
+PR,sinalizacao e seguranca,3,3,271.79
+PR,tablets impressao imagem,3,3,250
+PR,telefonia,250,226,13273.28
+PR,telefonia fixa,6,6,279.68
+PR,utilidades domesticas,337,283,31221.6
+RJ,Sem categoria,224,199,23900.61
+RJ,agro industria e comercio,28,25,8598.86
+RJ,alimentos,47,41,2808.31
+RJ,alimentos bebidas,52,41,2811.4
+RJ,artes,33,32,2982.9
+RJ,artigos de festas,6,5,291.5
+RJ,artigos de natal,15,12,615.32
+RJ,audio,58,54,9360.35
+RJ,automotivo,442,413,65838.1
+RJ,bebes,359,345,42318.52
+RJ,bebidas,55,41,5604.82
+RJ,beleza saude,1064,974,145298.62
+RJ,brinquedos,585,552,74187.79
+RJ,cama mesa banho,1644,1393,148035.23
+RJ,casa conforto,61,56,7954.87
+RJ,casa conforto 2,4,2,51.6
+RJ,casa construcao,72,51,7067.68
+RJ,cds dvds musicais,2,2,90
+RJ,cine foto,5,5,528.6
+RJ,climatizacao,69,60,16446.2
+RJ,consoles games,142,131,17361.34
+RJ,construcao ferramentas construcao,122,105,21078.25
+RJ,construcao ferramentas ferramentas,9,9,1072.68
+RJ,construcao ferramentas iluminacao,21,19,3257.91
+RJ,construcao ferramentas jardim,39,29,6503.25
+RJ,construcao ferramentas seguranca,17,17,2736.43
+RJ,cool stuff,523,503,83909.95
+RJ,dvds blu ray,13,12,419.06
+RJ,eletrodomesticos,83,83,9064.48
+RJ,eletrodomesticos 2,45,45,28822.51
+RJ,eletronicos,437,400,26364.61
+RJ,eletroportateis,88,85,29607.4
+RJ,esporte lazer,1041,925,125148.04
+RJ,fashion bolsas e acessorios,200,185,16288.3
+RJ,fashion calcados,29,23,2381.11
+RJ,fashion esporte,2,2,129.8
+RJ,fashion roupa feminina,2,2,109.8
+RJ,fashion roupa infanto juvenil,1,1,110
+RJ,fashion roupa masculina,12,12,967.37
+RJ,fashion underwear e moda praia,17,14,1359.47
+RJ,ferramentas jardim,656,550,73505.37
+RJ,flores,8,7,255.6
+RJ,fraldas higiene,2,2,194.9
+RJ,industria comercio e negocios,28,23,3126.6
+RJ,informatica acessorios,1002,859,120289.45
+RJ,instrumentos musicais,80,76,20527.39
+RJ,livros importados,6,5,490.78
+RJ,livros interesse geral,57,55,4249.16
+RJ,livros tecnicos,29,29,1621.68
+RJ,malas acessorios,123,117,15062.48
+RJ,market place,36,34,2967.74
+RJ,moveis colchao e estofado,8,8,1019.99
+RJ,moveis cozinha area de servico jantar e jardim,47,43,7487.34
+RJ,moveis decoracao,1090,858,98427.86
+RJ,moveis escritorio,306,217,46912.19
+RJ,moveis quarto,20,17,3577.96
+RJ,moveis sala,117,96,16697.34
+RJ,musica,8,8,1017.85
+RJ,papelaria,331,305,33333.33
+RJ,pc gamer,2,2,259.98
+RJ,pcs,23,22,23260.45
+RJ,perfumaria,451,415,54167.88
+RJ,pet shop,218,199,25752.52
+RJ,portateis casa forno e cafe,7,7,3911.09
+RJ,portateis cozinha e preparadores de alimentos,1,1,83.9
+RJ,relogios presentes,874,817,185379.65
+RJ,sinalizacao e seguranca,20,17,2445.54
+RJ,tablets impressao imagem,10,10,907.79
+RJ,telefonia,438,407,38434.07
+RJ,telefonia fixa,36,27,19566.18
+RJ,utilidades domesticas,877,746,77675.57
+RN,Sem categoria,6,6,578.54
+RN,alimentos,2,2,69.9
+RN,alimentos bebidas,4,4,356.05
+RN,artes,1,1,79.99
+RN,artigos de natal,1,1,19.83
+RN,audio,1,1,189
+RN,automotivo,19,17,4222.61
+RN,bebes,15,15,2334.39
+RN,beleza saude,58,57,13886.47
+RN,brinquedos,25,23,1964.52
+RN,cama mesa banho,30,24,3311.44
+RN,casa conforto,1,1,89.9
+RN,casa construcao,1,1,452.6
+RN,consoles games,6,6,1654.96
+RN,construcao ferramentas construcao,8,6,1655.57
+RN,construcao ferramentas jardim,3,3,163.7
+RN,construcao ferramentas seguranca,1,1,138.9
+RN,cool stuff,21,21,3800.28
+RN,dvds blu ray,1,1,16.9
+RN,eletrodomesticos,2,2,434.25
+RN,eletrodomesticos 2,2,2,1439.9
+RN,eletronicos,14,14,368.42
+RN,eletroportateis,3,3,266.98
+RN,esporte lazer,22,20,4101.37
+RN,fashion bolsas e acessorios,8,7,1455.79
+RN,fashion calcados,2,2,399.4
+RN,ferramentas jardim,19,16,2871.31
+RN,industria comercio e negocios,1,1,150
+RN,informatica acessorios,32,27,2801.27
+RN,instrumentos musicais,2,2,409.8
+RN,livros interesse geral,27,22,1432.6
+RN,livros tecnicos,1,1,65
+RN,malas acessorios,1,1,299.9
+RN,market place,2,2,129.8
+RN,moveis colchao e estofado,1,1,249
+RN,moveis cozinha area de servico jantar e jardim,2,2,339.9
+RN,moveis decoracao,29,29,3241.48
+RN,moveis escritorio,5,5,1244.72
+RN,moveis quarto,3,2,252
+RN,papelaria,13,11,3403.01
+RN,perfumaria,21,21,2970.59
+RN,pet shop,13,9,2301.68
+RN,relogios presentes,49,47,10160.42
+RN,sinalizacao e seguranca,1,1,75
+RN,telefonia,25,22,5303.29
+RN,utilidades domesticas,25,22,1882.55
+RO,Sem categoria,6,5,579.66
+RO,agro industria e comercio,4,1,88
+RO,alimentos,1,1,98.99
+RO,artes,2,2,148.64
+RO,artigos de natal,2,2,138.9
+RO,automotivo,10,10,1389.16
+RO,bebes,11,11,2214.39
+RO,beleza saude,25,23,7085.76
+RO,brinquedos,15,13,3079.05
+RO,cama mesa banho,15,15,1732.27
+RO,casa conforto,1,1,229
+RO,consoles games,1,1,19.9
+RO,construcao ferramentas construcao,4,4,1374.5
+RO,construcao ferramentas jardim,2,2,100.37
+RO,construcao ferramentas seguranca,1,1,339.9
+RO,cool stuff,13,12,2440.14
+RO,dvds blu ray,1,1,24.9
+RO,eletrodomesticos,2,2,261.58
+RO,eletronicos,6,6,245.25
+RO,eletroportateis,1,1,99.9
+RO,esporte lazer,20,17,3321.88
+RO,fashion bolsas e acessorios,9,7,632.49
+RO,fashion calcados,1,1,169.79
+RO,ferramentas jardim,7,6,555.4
+RO,industria comercio e negocios,1,1,79.9
+RO,informatica acessorios,23,17,2081.57
+RO,instrumentos musicais,1,1,39.9
+RO,livros interesse geral,1,1,44.99
+RO,malas acessorios,6,6,1181.6
+RO,market place,1,1,149.99
+RO,moveis decoracao,13,10,1545.18
+RO,moveis escritorio,6,5,1087.86
+RO,moveis sala,1,1,139.9
+RO,papelaria,8,7,723.6
+RO,pcs,2,2,2499.9
+RO,perfumaria,6,6,1291.3
+RO,pet shop,8,8,975.53
+RO,portateis casa forno e cafe,1,1,1999
+RO,relogios presentes,15,14,4553.27
+RO,seguros e servicos,1,1,183.29
+RO,telefonia,19,17,668.07
+RO,utilidades domesticas,5,5,525.97
+RR,Sem categoria,2,2,245.98
+RR,automotivo,1,1,219.9
+RR,bebes,2,2,988.87
+RR,beleza saude,7,6,1050.61
+RR,cama mesa banho,3,2,609.7
+RR,cool stuff,2,2,129.98
+RR,eletrodomesticos,3,3,954.18
+RR,eletronicos,2,2,27.3
+RR,esporte lazer,8,6,1350.6
+RR,ferramentas jardim,2,2,210
+RR,informatica acessorios,5,5,468.01
+RR,moveis decoracao,6,4,590.99
+RR,moveis escritorio,1,1,289.9
+RR,papelaria,2,2,129.98
+RR,perfumaria,1,1,244
+RR,relogios presentes,1,1,219
+RR,telefonia,4,4,100.43
+RS,Sem categoria,99,84,8380.4
+RS,agro industria e comercio,9,9,3155.93
+RS,alimentos,13,12,727.82
+RS,alimentos bebidas,6,4,249
+RS,artes,9,9,611.44
+RS,artigos de festas,4,3,359.6
+RS,artigos de natal,6,5,484.9
+RS,audio,16,16,2245.2
+RS,automotivo,188,176,26333.12
+RS,bebes,210,201,30458.93
+RS,bebidas,18,14,1073.44
+RS,beleza saude,436,396,51327.72
+RS,brinquedos,212,203,29037.52
+RS,cama mesa banho,614,540,60270.74
+RS,casa conforto,21,19,2991.89
+RS,casa conforto 2,1,1,109.99
+RS,casa construcao,43,37,7497.72
+RS,cds dvds musicais,5,3,225
+RS,cine foto,12,9,821.58
+RS,climatizacao,15,12,1702.19
+RS,consoles games,61,58,8700.54
+RS,construcao ferramentas construcao,44,35,5578.65
+RS,construcao ferramentas ferramentas,8,8,1113.4
+RS,construcao ferramentas iluminacao,24,18,2252.53
+RS,construcao ferramentas jardim,7,7,1012.98
+RS,construcao ferramentas seguranca,8,7,1176.31
+RS,cool stuff,262,255,46676.34
+RS,dvds blu ray,4,4,153.6
+RS,eletrodomesticos,44,44,6141.38
+RS,eletrodomesticos 2,12,12,10800.18
+RS,eletronicos,165,157,8378.81
+RS,eletroportateis,45,39,15317.7
+RS,esporte lazer,475,421,53788.32
+RS,fashion bolsas e acessorios,80,77,8172.47
+RS,fashion calcados,10,10,742.8
+RS,fashion esporte,2,2,49.98
+RS,fashion roupa masculina,9,7,638.79
+RS,fashion underwear e moda praia,3,3,397.8
+RS,ferramentas jardim,290,232,36678.7
+RS,flores,3,3,75.6
+RS,industria comercio e negocios,23,19,3147.49
+RS,informatica acessorios,485,390,52757.73
+RS,instrumentos musicais,32,30,9106.6
+RS,la cuisine,3,3,428.99
+RS,livros importados,2,2,136.89
+RS,livros interesse geral,28,28,2540.85
+RS,livros tecnicos,12,12,913.56
+RS,malas acessorios,56,56,6959.95
+RS,market place,21,21,1978.53
+RS,moveis cozinha area de servico jantar e jardim,13,12,1969.6
+RS,moveis decoracao,561,444,54813.58
+RS,moveis escritorio,68,56,10512.58
+RS,moveis quarto,2,2,435
+RS,moveis sala,24,22,3582.95
+RS,musica,1,1,299
+RS,papelaria,148,137,12769.01
+RS,pc gamer,1,1,219
+RS,pcs,8,8,8546.89
+RS,perfumaria,155,146,20554.25
+RS,pet shop,99,84,11045.61
+RS,portateis casa forno e cafe,3,3,494.9
+RS,portateis cozinha e preparadores de alimentos,1,1,979
+RS,relogios presentes,233,227,48152.53
+RS,sinalizacao e seguranca,17,14,1392.45
+RS,tablets impressao imagem,1,1,99
+RS,telefonia,292,255,19159.68
+RS,telefonia fixa,19,18,2402.76
+RS,utilidades domesticas,434,350,38994.63
+SC,Sem categoria,63,62,7263.55
+SC,agro industria e comercio,3,3,1069.98
+SC,alimentos,16,14,747.44
+SC,alimentos bebidas,3,3,90.7
+SC,artes,6,6,422.19
+SC,artes e artesanato,1,1,289.49
+SC,artigos de festas,2,2,258.9
+SC,artigos de natal,14,11,898.12
+SC,audio,10,10,1592.57
+SC,automotivo,182,164,27531.28
+SC,bebes,113,97,16878.47
+SC,bebidas,14,14,891.91
+SC,beleza saude,309,287,39760.16
+SC,brinquedos,120,115,15783.32
+SC,cama mesa banho,330,272,31148.52
+SC,casa conforto,12,12,1626.19
+SC,casa construcao,25,22,3878.12
+SC,cine foto,4,4,1106.89
+SC,climatizacao,4,1,599.6
+SC,consoles games,34,33,4387.53
+SC,construcao ferramentas construcao,30,21,4976.8
+SC,construcao ferramentas ferramentas,5,5,495.6
+SC,construcao ferramentas iluminacao,16,10,1499.16
+SC,construcao ferramentas jardim,5,4,234.2
+SC,construcao ferramentas seguranca,13,12,2850.64
+SC,cool stuff,159,148,28498.8
+SC,dvds blu ray,2,2,44.8
+SC,eletrodomesticos,25,24,3048.51
+SC,eletrodomesticos 2,17,17,7989.38
+SC,eletronicos,125,114,8322.86
+SC,eletroportateis,28,26,8589.04
+SC,esporte lazer,363,315,44116.9
+SC,fashion bolsas e acessorios,79,75,6235.96
+SC,fashion calcados,7,5,750.1
+SC,fashion esporte,3,3,169.75
+SC,fashion roupa feminina,1,1,19.9
+SC,fashion roupa infanto juvenil,2,2,89.89
+SC,fashion roupa masculina,2,2,89.89
+SC,fashion underwear e moda praia,8,7,367.2
+SC,ferramentas jardim,183,145,23779.34
+SC,industria comercio e negocios,16,13,1470.88
+SC,informatica acessorios,320,267,37757.13
+SC,instrumentos musicais,30,24,7741.89
+SC,la cuisine,2,2,494
+SC,livros importados,1,1,24.95
+SC,livros interesse geral,23,20,1890.22
+SC,livros tecnicos,10,9,975.23
+SC,malas acessorios,35,35,5926.77
+SC,market place,14,14,1448.69
+SC,moveis colchao e estofado,2,2,119.7
+SC,moveis cozinha area de servico jantar e jardim,7,6,714.48
+SC,moveis decoracao,354,276,32335.34
+SC,moveis escritorio,62,42,10439.13
+SC,moveis quarto,3,3,803
+SC,moveis sala,12,12,2131.37
+SC,papelaria,94,83,8917.91
+SC,pcs,5,5,6069.98
+SC,perfumaria,118,108,13954.45
+SC,pet shop,85,79,9018
+SC,portateis casa forno e cafe,4,4,4754.9
+SC,relogios presentes,185,164,33419.33
+SC,sinalizacao e seguranca,10,5,612.5
+SC,telefonia,175,165,12175.47
+SC,telefonia fixa,7,5,1916.88
+SC,utilidades domesticas,264,224,27047.49
+SE,Sem categoria,2,2,173.75
+SE,alimentos,1,1,18.45
+SE,alimentos bebidas,1,1,119.9
+SE,automotivo,21,20,2373.88
+SE,bebes,8,8,1447.49
+SE,beleza saude,40,40,8883.66
+SE,brinquedos,11,11,1100.29
+SE,cama mesa banho,15,14,1812.17
+SE,casa conforto,1,1,219
+SE,casa construcao,3,3,884.95
+SE,consoles games,6,5,1731.99
+SE,construcao ferramentas construcao,1,1,779.9
+SE,construcao ferramentas iluminacao,1,1,230
+SE,construcao ferramentas seguranca,1,1,77.9
+SE,cool stuff,17,17,5686.67
+SE,eletrodomesticos,1,1,80
+SE,eletrodomesticos 2,1,1,119.99
+SE,eletronicos,19,13,1105.84
+SE,eletroportateis,3,3,1486.7
+SE,esporte lazer,35,31,3116.92
+SE,fashion bolsas e acessorios,8,8,466.5
+SE,ferramentas jardim,29,19,3568.13
+SE,industria comercio e negocios,3,3,252
+SE,informatica acessorios,36,33,4052.9
+SE,instrumentos musicais,3,3,1714.8
+SE,livros importados,1,1,59.89
+SE,livros interesse geral,1,1,135
+SE,malas acessorios,3,3,289.7
+SE,market place,3,3,533.8
+SE,moveis decoracao,25,19,4231.39
+SE,moveis escritorio,3,3,506.93
+SE,moveis quarto,2,2,269.98
+SE,moveis sala,3,2,870.99
+SE,papelaria,3,3,208.8
+SE,pcs,2,2,2500
+SE,perfumaria,7,6,868.72
+SE,pet shop,3,3,172.54
+SE,relogios presentes,20,20,2896
+SE,sinalizacao e seguranca,2,1,169.98
+SE,telefonia,28,27,2365.89
+SE,telefonia fixa,2,1,69.98
+SE,utilidades domesticas,10,8,1267.48
+SP,Sem categoria,655,589,67194.6
+SP,agro industria e comercio,95,85,25884.05
+SP,alimentos,285,246,15478.57
+SP,alimentos bebidas,136,111,6402.16
+SP,artes,99,94,14937.84
+SP,artes e artesanato,16,15,906.25
+SP,artigos de festas,18,18,1585.88
+SP,artigos de natal,50,44,2143.98
+SP,audio,145,139,17538.49
+SP,automotivo,1747,1615,214277.27
+SP,bebes,1276,1184,156716.76
+SP,bebidas,211,167,9125.12
+SP,beleza saude,4204,3789,462305.22
+SP,brinquedos,1712,1612,185561.83
+SP,cama mesa banho,5235,4416,478284.52
+SP,casa conforto,204,184,27333.63
+SP,casa conforto 2,14,11,456.78
+SP,casa construcao,268,204,34286.58
+SP,cds dvds musicais,6,6,350
+SP,cine foto,31,28,2033.91
+SP,climatizacao,139,117,22761.84
+SP,consoles games,496,462,64100.25
+SP,construcao ferramentas construcao,428,337,60894.73
+SP,construcao ferramentas ferramentas,33,32,6786.25
+SP,construcao ferramentas iluminacao,143,110,18972.16
+SP,construcao ferramentas jardim,99,80,7482.75
+SP,construcao ferramentas seguranca,66,56,14227.47
+SP,cool stuff,1364,1314,213186.89
+SP,dvds blu ray,23,21,4292.66
+SP,eletrodomesticos,347,345,33872.23
+SP,eletrodomesticos 2,89,88,33073.76
+SP,eletronicos,1005,938,53164.94
+SP,eletroportateis,307,281,72283.81
+SP,esporte lazer,3667,3296,386357.01
+SP,fashion bolsas e acessorios,861,780,57242.3
+SP,fashion calcados,91,84,6898.6
+SP,fashion esporte,12,12,939.8
+SP,fashion roupa feminina,28,20,1448.97
+SP,fashion roupa infanto juvenil,4,4,279.97
+SP,fashion roupa masculina,57,49,4294.28
+SP,fashion underwear e moda praia,55,54,3670.75
+SP,ferramentas jardim,1559,1267,153180.74
+SP,flores,11,10,438.67
+SP,fraldas higiene,31,19,1087.69
+SP,industria comercio e negocios,128,115,18520.7
+SP,informatica acessorios,3170,2679,350747.88
+SP,instrumentos musicais,269,253,69582.41
+SP,la cuisine,6,5,729
+SP,livros importados,37,33,2484.5
+SP,livros interesse geral,227,214,19293.65
+SP,livros tecnicos,113,110,7490.78
+SP,malas acessorios,455,420,57144.97
+SP,market place,117,105,9824.63
+SP,moveis colchao e estofado,22,22,2083.9
+SP,moveis cozinha area de servico jantar e jardim,143,124,24029.26
+SP,moveis decoracao,3531,2724,286708.02
+SP,moveis escritorio,662,510,108018.87
+SP,moveis quarto,52,44,9946.06
+SP,moveis sala,202,161,23332.23
+SP,musica,12,12,2093.25
+SP,papelaria,1064,982,90598.73
+SP,pc gamer,4,3,806.99
+SP,pcs,59,50,61993.27
+SP,perfumaria,1477,1365,166630.55
+SP,pet shop,898,771,89396.15
+SP,portateis casa forno e cafe,35,34,16562.55
+SP,portateis cozinha e preparadores de alimentos,8,7,736.31
+SP,relogios presentes,2281,2135,435009.92
+SP,sinalizacao e seguranca,95,65,7949.51
+SP,tablets impressao imagem,32,31,2449.76
+SP,telefonia,1646,1521,104088.28
+SP,telefonia fixa,117,97,15582.33
+SP,utilidades domesticas,3265,2781,275378.63
+TO,Sem categoria,5,4,511.99
+TO,audio,1,1,175
+TO,automotivo,16,16,2418.84
+TO,bebes,7,7,2179.63
+TO,beleza saude,36,29,4798.99
+TO,brinquedos,13,12,1864.15
+TO,cama mesa banho,10,9,1010.83
+TO,casa conforto,1,1,599
+TO,casa construcao,1,1,79.9
+TO,consoles games,4,3,328.7
+TO,construcao ferramentas iluminacao,2,2,274
+TO,cool stuff,16,16,3429.41
+TO,eletrodomesticos,1,1,143.75
+TO,eletrodomesticos 2,3,3,1016.98
+TO,eletronicos,7,6,148.28
+TO,esporte lazer,25,23,5144.32
+TO,fashion bolsas e acessorios,8,6,331.39
+TO,fashion calcados,1,1,199.7
+TO,ferramentas jardim,13,8,1206.3
+TO,industria comercio e negocios,1,1,69
+TO,informatica acessorios,21,19,4360.97
+TO,instrumentos musicais,1,1,36.9
+TO,livros interesse geral,1,1,32.9
+TO,livros tecnicos,2,2,204.6
+TO,malas acessorios,2,2,349.8
+TO,market place,1,1,62.8
+TO,moveis cozinha area de servico jantar e jardim,1,1,129
+TO,moveis decoracao,18,14,2047.09
+TO,moveis escritorio,6,5,1226.54
+TO,moveis sala,2,2,246.2
+TO,papelaria,3,3,276.8
+TO,pcs,1,1,1200
+TO,perfumaria,13,12,1804.93
+TO,pet shop,4,4,332.3
+TO,portateis casa forno e cafe,1,1,1999
+TO,relogios presentes,30,27,5446.89
+TO,telefonia,21,20,1268.12
+TO,telefonia fixa,2,2,1390.99
+TO,utilidades domesticas,14,12,1275.75

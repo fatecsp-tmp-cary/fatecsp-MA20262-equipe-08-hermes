@@ -1,0 +1,21 @@
+DEFINE
+    MEASURE 'Vendas'[Valor das vendas] = DIVIDE(SUM(Vendas[valor_centavos]), 100)
+    MEASURE 'Vendas'[Pedidos com vendas] = DISTINCTCOUNT(Vendas[id_pedido])
+    MEASURE 'Vendas'[Registros de venda] = COUNTROWS(Vendas)
+    MEASURE 'Vendas'[Valor médio por pedido] = DIVIDE([Valor das vendas], [Pedidos com vendas])
+    MEASURE 'Vendas'[Frete] = DIVIDE(SUM(Vendas[frete_centavos]), 100)
+    MEASURE 'Pagamentos'[Pedidos com pagamento] = DISTINCTCOUNT(Pagamentos[id_pedido])
+    MEASURE 'Pagamentos'[Registros de pagamento] = COUNTROWS(Pagamentos)
+    MEASURE 'Pagamentos'[Valor pago] = DIVIDE(SUM(Pagamentos[valor_pago_centavos]), 100)
+
+EVALUATE
+ROW (
+    "Valor das vendas", [Valor das vendas],
+    "Pedidos com vendas", [Pedidos com vendas],
+    "Registros de venda", [Registros de venda],
+    "Valor médio por pedido", [Valor médio por pedido],
+    "Frete", [Frete],
+    "Pedidos com pagamento", [Pedidos com pagamento],
+    "Registros de pagamento", [Registros de pagamento],
+    "Valor pago", [Valor pago]
+)
